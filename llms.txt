@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the jukebox: the 1889 nickel-in-the-slot phonograph, Wurlitzer and Seeburg, how the mechanism works, route operators, the mob hearings, royalties, Scopitone, TouchTunes and what an old one is worth.
 
-Independent cited field guide, 7,605 words, 146 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
+Independent cited field guide, 7,667 words, 148 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
 
 ## Sections
 - [A nickel in the slot](https://jukebox.cold.fyi/nickel/): The first one went into a San Francisco saloon on November 23, 1889. It played one wax cylinder, through rubber tubes you held to your ears, and every listener paid separately. The jukebox was a business model before it was a machine.
@@ -31,6 +31,8 @@ Independent cited field guide, 7,605 words, 146 sources, updated December 2026. 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://claw.cold.fyi/ - The Claw: how claw machines work
+- https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work
 - https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
 - https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
 - https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame

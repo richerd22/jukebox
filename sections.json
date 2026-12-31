@@ -93,7 +93,7 @@
   "title": "Inside the box",
   "short": "A jukebox is three machines in one cabinet: something that takes money and counts credits, something that remembers what was picked, and a robot arm that finds the record. The memory is the clever part. From 1955, Seeburg did it with the same magnetic cores as early computers.",
   "url": "https://jukebox.cold.fyi/inside/",
-  "words": 561,
+  "words": 605,
   "sources": [
    33,
    43,
@@ -173,7 +173,7 @@
   "title": "What it played",
   "short": "Radio in the 1930s played what a network in New York thought suitable. A jukebox played whatever the people in that room would pay a nickel for. More than half of America's jukeboxes were in the South, and the music that came out of them is most of what happened next.",
   "url": "https://jukebox.cold.fyi/played/",
-  "words": 470,
+  "words": 488,
   "sources": [
    14,
    26,
@@ -181,7 +181,9 @@
    39,
    42,
    57,
-   77
+   77,
+   78,
+   79
   ]
  },
  {
@@ -192,8 +194,6 @@
   "url": "https://jukebox.cold.fyi/pictures/",
   "words": 514,
   "sources": [
-   78,
-   79,
    80,
    81,
    82,
@@ -205,7 +205,9 @@
    88,
    89,
    90,
-   91
+   91,
+   92,
+   93
   ]
  },
  {
@@ -223,12 +225,12 @@
    41,
    42,
    58,
-   92,
-   93,
    94,
    95,
    96,
-   97
+   97,
+   98,
+   99
   ]
  },
  {
@@ -242,8 +244,6 @@
    17,
    20,
    53,
-   98,
-   99,
    100,
    101,
    102,
@@ -259,7 +259,9 @@
    112,
    113,
    114,
-   115
+   115,
+   116,
+   117
   ]
  },
  {
@@ -273,9 +275,7 @@
    20,
    33,
    76,
-   93,
-   116,
-   117,
+   95,
    118,
    119,
    120,
@@ -285,7 +285,9 @@
    124,
    125,
    126,
-   127
+   127,
+   128,
+   129
   ]
  },
  {
@@ -301,16 +303,16 @@
    41,
    49,
    51,
-   93,
-   128,
-   129,
+   95,
    130,
    131,
    132,
    133,
    134,
    135,
-   136
+   136,
+   137,
+   138
   ]
  },
  {
@@ -322,8 +324,6 @@
   "words": 427,
   "sources": [
    33,
-   137,
-   138,
    139,
    140,
    141,
@@ -331,7 +331,9 @@
    143,
    144,
    145,
-   146
+   146,
+   147,
+   148
   ]
  }
 ]

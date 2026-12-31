@@ -14,7 +14,7 @@ That's why the first charts for country and for rhythm and blues [counted jukebo
 
 Glenn Miller thought so. *Time* reported in 1939 that he credited his rise to the "juke-box", the first time the magazine printed the word.[^juk-wwwords]
 
-Louis Jordan is the clearer case. His records were short, funny and built for a noisy room, and he was on top of the race records jukebox chart for 113 weeks.[^juk-wrace]
+Louis Jordan is the clearer case. His records were short, funny and built for a noisy room, and people called him the King of the Jukebox.[^juk-legacy] He had 57 national hits between 1942 and 1951, and spent 113 weeks on top of the race records jukebox chart.[^juk-blues][^juk-wrace]
 
 ### Why did rock and roll sound better on a jukebox?
 
