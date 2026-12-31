@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the jukebox: the 1889 nickel-in-the-slot phonograph, Wurlitzer and Seeburg, how the mechanism works, route operators, the mob hearings, royalties, Scopitone, TouchTunes and what an old one is worth.
 
-Independent cited field guide, 7,742 words, 150 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
+Independent cited field guide, 8,063 words, 153 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
 
 ## Sections
 - [A nickel in the slot](https://jukebox.cold.fyi/nickel/): The first one went into a San Francisco saloon on November 23, 1889. It played one wax cylinder, through rubber tubes you held to your ears, and every listener paid separately. The jukebox was a business model before it was a machine.
@@ -14,6 +14,7 @@ Independent cited field guide, 7,742 words, 150 sources, updated December 2026. 
 - [The racket](https://jukebox.cold.fyi/racket/): A jukebox is a box of untraceable coins in a bar. Organized crime noticed early. In 1958 and 1959 a US Senate committee, with Robert Kennedy asking the questions, spent months on who controlled the machines in Chicago, New York and a string of smaller cities.
 - [Who got paid](https://jukebox.cold.fyi/paid/): For 68 years, American songwriters got nothing when a jukebox played their song. The law said so. From 1978 operators paid $8 a machine a year, then $63, then a negotiated fee through an office in Nashville that closed in 2025.
 - [What it played](https://jukebox.cold.fyi/played/): Radio in the 1930s played what a network in New York thought suitable. A jukebox played whatever the people in that room would pay a nickel for. More than half of America's jukeboxes were in the South, and the music that came out of them is most of what happened next.
+- [The all-time top 40](https://jukebox.cold.fyi/top/): In 1989 the people who empty the coin boxes voted on the biggest jukebox records ever. Ten years later they changed their minds about first place. Neither list counted a single coin.
 - [Pictures and phone lines](https://jukebox.cold.fyi/pictures/): Twice, somebody put a movie screen on a jukebox, in 1940 and again in 1960. Both times it worked for a few years. And in Seattle, for 20 years, the jukebox was a telephone with a woman at the other end playing your record.
 - [The long fade](https://jukebox.cold.fyi/fade/): Nothing killed the jukebox. Television kept people home, radio DJs took over the job of breaking records, and a bar's worth of quarters went into video games. Two of the big four were gone by 1980. The machine itself changed format twice and kept going.
 - [The screen on the wall](https://jukebox.cold.fyi/digital/): The jukebox in most American bars today is a touchscreen with an internet connection, and most of the people using it never touch it. They pick from their phone. You can pay more to go first, the bar can block songs, and the bartender has a button that skips yours.
@@ -31,6 +32,8 @@ Independent cited field guide, 7,742 words, 150 sources, updated December 2026. 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://slot.cold.fyi/ - The Slot: how slot machines work
+- https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
 - https://encore.cold.fyi/ - The Encore: why bands leave and come back
 - https://claw.cold.fyi/ - The Claw: how claw machines work
 - https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work

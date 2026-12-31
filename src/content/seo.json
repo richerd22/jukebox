@@ -42,7 +42,8 @@
   "digital": "Digital jukeboxes: TouchTunes, Fast Pass, blocked songs, money",
   "world": "Jukeboxes in Britain, Japan and Germany: BAL-AMi, Sega, NSM",
   "keeping": "Buying and restoring an old jukebox: value, parts, what breaks",
-  "odd": "Silent records, Happy Days and other jukebox oddities"
+  "odd": "Silent records, Happy Days and other jukebox oddities",
+  "top": "The most played jukebox songs of all time, and who counted"
  },
  "noticed": [
   [
@@ -116,6 +117,10 @@
   [
    "It played records over the phone",
    "/pictures/#what-was-the-telephone-jukebox"
+  ],
+  [
+   "\"Crazy\" is always on",
+   "/top/#why-is-a-slow-song-at-the-top"
   ]
  ],
  "aliases": {
@@ -137,6 +142,7 @@
   "why-was-the-mob-interested-in-jukeboxes": "mafia gangster gangsters organized crime outfit",
   "what-is-the-most-famous-jukebox": "wurlitzer 1015 bubbler model iconic classic",
   "who-invented-the-jukebox": "first earliest inventor 1889 oldest",
-  "why-are-45s-tied-to-jukeboxes": "45 rpm seven inch single"
+  "why-are-45s-tied-to-jukeboxes": "45 rpm seven inch single",
+  "what-is-the-most-played-jukebox-song-of-all-time": " top 40 crazy patsy cline hound dog list"
  }
 }

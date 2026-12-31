@@ -18,10 +18,6 @@ Two of them. The cabinet in the opening credits for the first ten seasons is a 1
 
 Fonzie starting it with his fist is a television invention with an older relative: in *Giant*, in 1956, a jukebox starts up when somebody falls against it.[^juk-ieee]
 
-### What is the most played jukebox song ever?
-
-By the operators' own count, "Hound Dog". In 1989, for the hundredth birthday of the coin phonograph, their trade association published a list of the most-played singles, with Elvis Presley first and Patsy Cline's "Crazy" second. When the list was redone about ten years later, the two had swapped.[^juk-amsong]
-
 ### What is National Jukebox Day?
 
 The day before American Thanksgiving. TouchTunes and a calendar company declared it in 2016.[^juk-replay17] The date wasn't random: the Wednesday before the holiday, when everybody is back in their hometown, is by reputation the biggest bar night of the year.[^juk-vtnjd]

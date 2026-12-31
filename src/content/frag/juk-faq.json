@@ -58,5 +58,10 @@
   "q": "Was the mob really in the jukebox business?",
   "a": "In some cities, yes. A US Senate committee held months of hearings on it in 1958 and 1959. Most operators were small family firms.",
   "section": "racket"
+ },
+ {
+  "q": "What is the most played jukebox song of all time?",
+  "a": "By the operators' own list, \"Hound Dog\" in 1989 and \"Crazy\" about 10 years later. Both were votes, not counts.",
+  "section": "top"
  }
 ]

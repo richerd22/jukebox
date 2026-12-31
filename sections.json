@@ -188,16 +188,27 @@
  },
  {
   "n": 10,
+  "slug": "top",
+  "title": "The all-time top 40",
+  "short": "In 1989 the people who empty the coin boxes voted on the biggest jukebox records ever. Ten years later they changed their minds about first place. Neither list counted a single coin.",
+  "url": "https://jukebox.cold.fyi/top/",
+  "words": 380,
+  "sources": [
+   1,
+   80,
+   81,
+   82,
+   83
+  ]
+ },
+ {
+  "n": 11,
   "slug": "pictures",
   "title": "Pictures and phone lines",
   "short": "Twice, somebody put a movie screen on a jukebox, in 1940 and again in 1960. Both times it worked for a few years. And in Seattle, for 20 years, the jukebox was a telephone with a woman at the other end playing your record.",
   "url": "https://jukebox.cold.fyi/pictures/",
   "words": 589,
   "sources": [
-   80,
-   81,
-   82,
-   83,
    84,
    85,
    86,
@@ -209,11 +220,15 @@
    92,
    93,
    94,
-   95
+   95,
+   96,
+   97,
+   98,
+   99
   ]
  },
  {
-  "n": 11,
+  "n": 12,
   "slug": "fade",
   "title": "The long fade",
   "short": "Nothing killed the jukebox. Television kept people home, radio DJs took over the job of breaking records, and a bar's worth of quarters went into video games. Two of the big four were gone by 1980. The machine itself changed format twice and kept going.",
@@ -227,16 +242,16 @@
    41,
    42,
    58,
-   96,
-   97,
-   98,
-   99,
    100,
-   101
+   101,
+   102,
+   103,
+   104,
+   105
   ]
  },
  {
-  "n": 12,
+  "n": 13,
   "slug": "digital",
   "title": "The screen on the wall",
   "short": "The jukebox in most American bars today is a touchscreen with an internet connection, and most of the people using it never touch it. They pick from their phone. You can pay more to go first, the bar can block songs, and the bartender has a button that skips yours.",
@@ -246,10 +261,6 @@
    17,
    20,
    53,
-   102,
-   103,
-   104,
-   105,
    106,
    107,
    108,
@@ -263,11 +274,15 @@
    116,
    117,
    118,
-   119
+   119,
+   120,
+   121,
+   122,
+   123
   ]
  },
  {
-  "n": 13,
+  "n": 14,
   "slug": "world",
   "title": "Elsewhere",
   "short": "The jukebox was an American export, and most countries first met it through American soldiers. Britain kept the imports out, so it built its own. Japan did the same, and the company that built Japan's first one is better known now for a hedgehog.",
@@ -277,11 +292,7 @@
    20,
    33,
    76,
-   97,
-   120,
-   121,
-   122,
-   123,
+   101,
    124,
    125,
    126,
@@ -289,11 +300,15 @@
    128,
    129,
    130,
-   131
+   131,
+   132,
+   133,
+   134,
+   135
   ]
  },
  {
-  "n": 14,
+  "n": 15,
   "slug": "keeping",
   "title": "Keeping one",
   "short": "An old jukebox is a 300-pound machine with a tube amplifier, a hundred moving parts and 70-year-old grease. Budget for the restoration, not the purchase. The good news is that parts, manuals and people who know them are all still around.",
@@ -305,37 +320,36 @@
    41,
    49,
    51,
-   97,
-   132,
-   133,
-   134,
-   135,
+   101,
    136,
    137,
    138,
    139,
-   140
+   140,
+   141,
+   142,
+   143,
+   144
   ]
  },
  {
-  "n": 15,
+  "n": 16,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "Students once paid a jukebox to shut up. The most famous jukebox on television was two different machines. And the busiest night of the year for the modern ones is the Wednesday before Thanksgiving.",
   "url": "https://jukebox.cold.fyi/odd/",
-  "words": 427,
+  "words": 368,
   "sources": [
    33,
-   141,
-   142,
-   143,
-   144,
    145,
    146,
    147,
    148,
    149,
-   150
+   150,
+   151,
+   152,
+   153
   ]
  }
 ]
