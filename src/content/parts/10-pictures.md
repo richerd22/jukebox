@@ -8,11 +8,15 @@ The Panoram, from the Mills Novelty Company of Chicago. It was a wooden cabinet 
 
 Mills launched it in September 1940 with a four-day party at the Roosevelt Hotel in Hollywood. Five thousand people came.[^juk-jstorpan] James Roosevelt, the president's son, had put money in and did much of the publicity.[^juk-iu]
 
-The films were called Soundies: three-minute musical numbers, in black and white. More than 1,800 were made between 1940 and 1947.[^juk-wsoundie]
+The films were called Soundies: three-minute musical numbers, in black and white. About 1,850 were made between 1940 and 1947, for somewhere between 3,000 and 5,000 machines.[^juk-jstorpan]
+
+### Who was in the Soundies?
+
+People the movie studios had no room for. Around 300 of the films had Black performers in the lead, some with entirely Black casts, at a time when Hollywood gave them minor parts.[^juk-iublack] Dorothy Dandridge, Louis Armstrong and the Nat King Cole Trio all made them.[^juk-ucla] The company listed those films under a separate heading in its catalog.[^juk-iublack]
 
 ### Why did the Panoram fail?
 
-You couldn't pick. Eight films were spliced into one loop, and your dime got you whichever was next.[^juk-wsoundie] Then the war cut off the materials to build more machines.[^juk-wpanoram] When new Soundies stopped coming in 1947, owners were left with a pay projector and nothing new to show.[^juk-iuleg]
+You couldn't pick. The machine held one reel of eight films, sent out weekly, and your dime got you whichever was next.[^juk-jstorpan][^juk-wsoundie] Then came wartime shortages, and after them television.[^juk-jstorpan] When new Soundies stopped coming in 1947, owners were left with a pay projector and nothing new to show.[^juk-iuleg]
 
 Because of the mirrors, Soundies were printed backwards. Run one on an ordinary projector and the signs read in reverse.[^juk-boing]
 

@@ -493,396 +493,408 @@
  },
  {
   "n": 83,
+  "key": "juk-iublack",
+  "title": "Indiana University Libraries Moving Image Archive: Racial representations on the Panoram",
+  "url": "https://collections.libraries.indiana.edu/IULMIA/exhibits/show/soundies--visualized-music-on-/racial-representations-on-the-"
+ },
+ {
+  "n": 84,
+  "key": "juk-ucla",
+  "title": "UCLA Film and Television Archive: Soundies",
+  "url": "https://www.cinema.ucla.edu/collections/soundies"
+ },
+ {
+  "n": 85,
   "key": "juk-wsoundie",
   "title": "Wikipedia: Soundie",
   "url": "https://en.wikipedia.org/wiki/Soundie"
  },
  {
-  "n": 84,
+  "n": 86,
   "key": "juk-iuleg",
   "title": "Indiana University Libraries Moving Image Archive: Legacy of the Soundies",
   "url": "https://collections.libraries.indiana.edu/IULMIA/exhibits/show/soundies--visualized-music-on-/legacy-of-the-soundies"
  },
  {
-  "n": 85,
+  "n": 87,
   "key": "juk-boing",
   "title": "Boing Boing: Scopitone archive",
   "url": "https://boingboing.net/2009/03/13/scopitone-archive.html"
  },
  {
-  "n": 86,
+  "n": 88,
   "key": "juk-wscop",
   "title": "Wikipedia: Scopitone",
   "url": "https://en.wikipedia.org/wiki/Scopitone"
  },
  {
-  "n": 87,
+  "n": 89,
   "key": "juk-cwscop",
   "title": "Collectors Weekly: Scopitone, '60s music videos you've never seen",
   "url": "https://www.collectorsweekly.com/articles/?p=21214"
  },
  {
-  "n": 88,
+  "n": 90,
   "key": "juk-atlas",
   "title": "Atlas Obscura: Early on-demand music streaming required lots of nickels",
   "url": "https://www.atlasobscura.com/articles/15099"
  },
  {
-  "n": 89,
+  "n": 91,
   "key": "juk-seamag",
   "title": "Seattle Magazine: Seattle artifacts - the Spotify of its day",
   "url": "https://seattlemag.com/seattle-living/seattle-artifact/seattle-artifacts-the-spotify-of-its-day/"
  },
  {
-  "n": 90,
+  "n": 92,
   "key": "juk-king5",
   "title": "KING 5: Seattle's original streaming music service was launched in 1939",
   "url": "https://king5.com/article/news/history/seattles-original-streaming-music-service-was-launched-in-1939/281-43af8319-7d6d-487a-897d-818cfa838fb4"
  },
  {
-  "n": 91,
+  "n": 93,
   "key": "juk-messy",
   "title": "Messy Nessy Chic: A mini Art Deco telephone jukebox",
   "url": "https://messynessychic.com/2023/09/29/stop-everything-and-behold-this-mini-art-deco-telephone-jukebox-circa-1935"
  },
  {
-  "n": 92,
+  "n": 94,
   "key": "juk-gioia",
   "title": "Ted Gioia, The Honest Broker: The first music streaming service",
   "url": "https://www.honest-broker.com/p/the-first-music-streaming-service"
  },
  {
-  "n": 93,
+  "n": 95,
   "key": "juk-timetel",
   "title": "Time: Music - telephonic juke",
   "url": "https://time.com/archive/6769998/music-telephonic-juke"
  },
  {
-  "n": 94,
+  "n": 96,
   "key": "juk-click2",
   "title": "Click Americana: Vintage jukeboxes, and Wurlitzer's last (1974)",
   "url": "https://clickamericana.com/eras/1950s/vintage-jukeboxes-including-classic-rock-ola-wurlitzer"
  },
  {
-  "n": 95,
+  "n": 97,
   "key": "juk-jwdw",
   "title": "Jukebox-World: Deutsche Wurlitzer",
   "url": "https://www.jukebox-world.de/en/Jukebox-Parts-Europe/Deutsche-Wurlitzer/"
  },
  {
-  "n": 96,
+  "n": 98,
   "key": "juk-time79",
   "title": "Time: Seeburg files for reorganization (1979)",
   "url": "https://content.time.com/time/magazine/article/0,9171,963070,00.html"
  },
  {
-  "n": 97,
+  "n": 99,
   "key": "juk-pnt",
   "title": "Phoenix New Times: This juke's for you",
   "url": "https://www.phoenixnewtimes.com/?p=40507702"
  },
  {
-  "n": 98,
+  "n": 100,
   "key": "juk-rmworld",
   "title": "Radiomuseum: Jukebox, history of jukeboxes worldwide",
   "url": "https://www.radiomuseum.org/forum/jukebox_history_of_jukeboxes_worldwide.html"
  },
  {
-  "n": 99,
+  "n": 101,
   "key": "juk-ppm",
   "title": "Pacific Pinball Museum atlas: Rock-Ola",
   "url": "https://atlas.pacificpinball.org/manufacturer/rock-ola"
  },
  {
-  "n": 100,
+  "n": 102,
   "key": "juk-sec",
   "title": "US Securities and Exchange Commission: TouchTunes Music Corp annual report for 1998",
   "url": "https://www.sec.gov/Archives/edgar/data/0000894568/000100452299000013/0001004522-99-000013.txt"
  },
  {
-  "n": 101,
+  "n": 103,
   "key": "juk-ndc",
   "title": "National Day Calendar: National Jukebox Day",
   "url": "https://www.nationaldaycalendar.com/national-day/national-jukebox-day-day-before-thanksgiving"
  },
  {
-  "n": 102,
+  "n": 104,
   "key": "juk-replay25",
   "title": "RePlay Magazine: Celebrating 25 years of TouchTunes",
   "url": "https://replaymag.com/?p=22126"
  },
  {
-  "n": 103,
+  "n": 105,
   "key": "juk-ttpress",
   "title": "TouchTunes: Press",
   "url": "https://www.touchtunes.com/about/press"
  },
  {
-  "n": 104,
+  "n": 106,
   "key": "juk-ttbiz",
   "title": "TouchTunes for business",
   "url": "https://business.touchtunes.com/"
  },
  {
-  "n": 105,
+  "n": 107,
   "key": "juk-lanc",
   "title": "LancasterOnline: Top TouchTunes songs across Lancaster city (2022)",
   "url": "https://lancasteronline.com/features/entertainment/from-livin-on-a-prayer-to-starboy-more-top-touchtunes-songs-from-locations-across-lancaster/article_6df4bef8-aade-11ec-9ede-d7da34f2a0ee.html"
  },
  {
-  "n": 106,
+  "n": 108,
   "key": "juk-arcade",
   "title": "Arcade Controls forum: Jukebox pricing question (2008)",
   "url": "https://forum.arcadecontrols.com/index.php/topic,77049.msg802748.html"
  },
  {
-  "n": 107,
+  "n": 109,
   "key": "juk-ttapp",
   "title": "TouchTunes: The app",
   "url": "https://www.touchtunes.com/play/app"
  },
  {
-  "n": 108,
+  "n": 110,
   "key": "juk-ttfilter",
   "title": "TouchTunes help: How do I filter or block a song, album, artist or genre?",
   "url": "https://touchtunes-tempo.helpshift.com/hc/en/4-tempo-us/faq/31-how-do-i-filter-block-a-song-album-artist-genre-or-style-of-music-from-my-jukebox"
  },
  {
-  "n": 109,
+  "n": 111,
   "key": "juk-ttfaq",
   "title": "TouchTunes for business: Questions",
   "url": "https://business.touchtunes.com/faq"
  },
  {
-  "n": 110,
+  "n": 112,
   "key": "juk-bollard",
   "title": "The Bollard: TouchTunes tyranny (2009)",
   "url": "https://thebollard.com/2009/10/07/touchtunes-tyranny/"
  },
  {
-  "n": 111,
+  "n": 113,
   "key": "juk-360",
   "title": "360 Degree Sound: Jukebox operators, true American independents",
   "url": "https://360degreesound.com/?p=107"
  },
  {
-  "n": 112,
+  "n": 114,
   "key": "juk-wtt",
   "title": "Wikipedia: TouchTunes",
   "url": "https://en.wikipedia.org/wiki/TouchTunes"
  },
  {
-  "n": 113,
+  "n": 115,
   "key": "juk-barrest",
   "title": "Bar & Restaurant: Digital's new dynamic",
   "url": "https://www.barandrestaurant.com/operations/digitals-new-dynamic"
  },
  {
-  "n": 114,
+  "n": 116,
   "key": "juk-pitt",
   "title": "Pittsburgh Magazine: Digital jukeboxes are evil, bar-ruining monsters",
   "url": "https://www.pittsburghmagazine.com/?p=6399"
  },
  {
-  "n": 115,
+  "n": 117,
   "key": "juk-replay19",
   "title": "RePlay Magazine: Rock-Ola sold; vinyl jukes and more to come (2019)",
   "url": "https://www.replaymag.com/rock-ola-sold-vinyl-jukes-more-to-come/"
  },
  {
-  "n": 116,
+  "n": 118,
   "key": "juk-slrocket",
   "title": "Sound Leisure: Rocket vinyl jukebox",
   "url": "https://soundleisure.com/product/rocket-vinyl-jukebox/"
  },
  {
-  "n": 117,
+  "n": 119,
   "key": "juk-sv18",
   "title": "Sound & Vision: Jukebox hero - the Sgt. Pepper's vinyl 45",
   "url": "https://www.soundandvision.com/content/sound-leisure-sgt-peppers-limited-edition-jukebox"
  },
  {
-  "n": 118,
+  "n": 120,
   "key": "juk-horn",
   "title": "Westminster Papers in Communication and Culture: Review of Juke Box Britain, by Adrian Horn",
   "url": "https://westminsterpapers.org/article/179/galley/3556/download"
  },
  {
-  "n": 119,
+  "n": 121,
   "key": "juk-lancs",
   "title": "Lancaster University: The Jukebox Project",
   "url": "https://wp.lancs.ac.uk/jukebox/?p=438"
  },
  {
-  "n": 120,
+  "n": 122,
   "key": "juk-beamish",
   "title": "Beamish Museum: The jukebox in the collection",
   "url": "https://www.beamish.org.uk/?p=12204"
  },
  {
-  "n": 121,
+  "n": 123,
   "key": "juk-lonmus",
   "title": "London Museum: BAL-AMi jukebox, 1958",
   "url": "https://londonmuseum.org.uk/collections/v/object-124747/jukebox"
  },
  {
-  "n": 122,
+  "n": 124,
   "key": "juk-wbalami",
   "title": "Wikipedia: BAL-AMi Jukeboxes",
   "url": "https://en.wikipedia.org/wiki/BAL-AMi_Jukeboxes"
  },
  {
-  "n": 123,
+  "n": 125,
   "key": "juk-the",
   "title": "Times Higher Education: Juke Box Britain (review)",
   "url": "https://www.timeshighereducation.com/node/81621"
  },
  {
-  "n": 124,
+  "n": 126,
   "key": "juk-nms",
   "title": "National Museums Scotland: Chantal Meteor 200 jukebox",
   "url": "https://nms.ac.uk/explore-our-collections/stories/science-and-technology/chantal-meteor-200-jukebox"
  },
  {
-  "n": 125,
+  "n": 127,
   "key": "juk-wsega",
   "title": "Wikipedia: Sega",
   "url": "https://en.wikipedia.org/wiki/Sega"
  },
  {
-  "n": 126,
+  "n": 128,
   "key": "juk-segajp",
   "title": "Sega: Company timeline",
   "url": "https://sega.jp/history/companyTimeline/en"
  },
  {
-  "n": 127,
+  "n": 129,
   "key": "juk-jwsega",
   "title": "Jukebox-World: The Sega 1000 (PDF)",
   "url": "https://www.jukebox-world.de/Forum/Archiv/Welt/SEGA.pdf"
  },
  {
-  "n": 128,
+  "n": 130,
   "key": "juk-segaretro",
   "title": "Sega Retro: Rock-Ola",
   "url": "https://segaretro.org/Rock-Ola"
  },
  {
-  "n": 129,
+  "n": 131,
   "key": "juk-360b",
   "title": "360 Degree Sound: Flat fee vs. percentage of revenue?",
   "url": "https://360degreesound.com/?p=633"
  },
  {
-  "n": 130,
+  "n": 132,
   "key": "juk-ak",
   "title": "AudioKarma forum: Wurlitzer jukebox",
   "url": "https://audiokarma.org/forums/threads/wurlitzer-jukebox.194975/"
  },
  {
-  "n": 131,
+  "n": 133,
   "key": "juk-pinside",
   "title": "Pinside forum: Jukebox owners and collectors",
   "url": "https://pinside.com/pinball/forum/topic/jukebox-owners-collectors/page/4"
  },
  {
-  "n": 132,
+  "n": 134,
   "key": "juk-acj",
   "title": "alt.collecting.juke-boxes: First service after fifty years",
   "url": "https://groups.google.com/g/alt.collecting.juke-boxes/c/CUcVEkqNfM8"
  },
  {
-  "n": 133,
+  "n": 135,
   "key": "juk-jwami2",
   "title": "Jukebox-World: Parts for AMI and Rowe/AMI",
   "url": "https://www.jukebox-world.de/en/Jukebox-Parts-USA-oxid/AMI-Rowe-AMI/"
  },
  {
-  "n": 134,
+  "n": 136,
   "key": "juk-rorestore",
   "title": "Rock-Ola: How we restore our vintage jukeboxes",
   "url": "https://www.rock-ola.com/blogs/news/how-we-restore-our-vintage-jukeboxes"
  },
  {
-  "n": 135,
+  "n": 137,
   "key": "juk-rovimeo",
   "title": "Rock-Ola: The authentic vinyl 45 jukebox",
   "url": "https://vimeo.com/395682969"
  },
  {
-  "n": 136,
+  "n": 138,
   "key": "juk-slprice",
   "title": "Sound Leisure: Rocket vinyl jukebox, Black Ash",
   "url": "https://soundleisure.com/?p=8149"
  },
  {
-  "n": 137,
+  "n": 139,
   "key": "juk-replay1015",
   "title": "RePlay Magazine: Jukebox - the Wurlitzer 1015",
   "url": "https://replaymag.com/?p=22520"
  },
  {
-  "n": 138,
+  "n": 140,
   "key": "juk-balami",
   "title": "BAL-AMi Jukeboxes: A celebration",
   "url": "https://www.bal-ami.com/"
  },
  {
-  "n": 139,
+  "n": 141,
   "key": "juk-midaily",
   "title": "The Michigan Daily, October 15, 1959: Silent records",
   "url": "https://digital.bentley.umich.edu/midaily/mdp.39015071754357/185"
  },
  {
-  "n": 140,
+  "n": 142,
   "key": "juk-variety",
   "title": "Variety, January 1959: The silent record",
   "url": "https://lantern.mediahist.org/catalog/variety213-1959-01_0455"
  },
  {
-  "n": 141,
+  "n": 143,
   "key": "juk-spin",
   "title": "Spin: Silent albums",
   "url": "https://www.spinmagazine.com/2021/03/silent-albums/"
  },
  {
-  "n": 142,
+  "n": 144,
   "key": "juk-ieee",
   "title": "IEEE History Center: Electrical technologies in the movies - jukeboxes",
   "url": "https://ieeecincinnati.org/?p=84"
  },
  {
-  "n": 143,
+  "n": 145,
   "key": "juk-amsong",
   "title": "American Songwriter: The most-played jukebox singles (1989)",
   "url": "https://americansongwriter.com/on-this-day-in-1989-patsy-cline-and-elvis-presley-shared-a-milestone-100-years-in-the-making/"
  },
  {
-  "n": 144,
+  "n": 146,
   "key": "juk-replay17",
   "title": "RePlay Magazine: TouchTunes celebrates another National Juke Day (2017)",
   "url": "https://www.replaymag.com/touchtunes-celebrates-another-national-juke-day/"
  },
  {
-  "n": 145,
+  "n": 147,
   "key": "juk-vtnjd",
   "title": "Vending Times: TouchTunes introduces National Jukebox Day (2016)",
   "url": "https://www.vendingtimes.com/news/touchtunes-and-calendar-organization-introduce-national-jukebox-day-touchtunes-ceo-looks-at-industrys-future/"
  },
  {
-  "n": 146,
+  "n": 148,
   "key": "juk-rohist",
   "title": "Rock-Ola: History",
   "url": "https://www.rock-ola.com/pages/history"
  },
  {
-  "n": 147,
+  "n": 149,
   "key": "juk-replayline",
   "title": "RePlay Magazine: Rock-Ola's line is rocking",
   "url": "https://replaymag.com/rock-olas-line-is-rocking"
  },
  {
-  "n": 148,
+  "n": 150,
   "key": "juk-mystic2",
   "title": "Mystic Stamp Company: US #2911, the 1995 juke box coil stamp",
   "url": "https://info.mysticstamp.com/this-day-in-history-november-23-1889/"
