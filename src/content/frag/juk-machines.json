@@ -1,0 +1,254 @@
+[
+ {
+  "name": "Nickel-in-the-slot phonograph",
+  "year": "1889",
+  "kind": "Cylinder",
+  "maker": "Pacific Phonograph Co.",
+  "plays": "1 song",
+  "detail": "An Edison phonograph with a coin slot and four listening tubes, in a San Francisco saloon.",
+  "source_url": "https://www.soundandvision.com/content/flashback-1889-coin-op-phono-foreshadows-jukebox"
+ },
+ {
+  "name": "Automatic Entertainer",
+  "year": "1906",
+  "kind": "78 rpm",
+  "maker": "John Gabel",
+  "plays": "24 selections",
+  "detail": "The first machine that let you choose, with the record changer on show.",
+  "source_url": "https://radiomuseum.org/forumdata/upload/Jukebox%5FHistory%5Frm2%2Epdf"
+ },
+ {
+  "name": "National Automatic Selective Phonograph",
+  "year": "1927",
+  "kind": "78 rpm",
+  "maker": "AMI",
+  "plays": "20 selections",
+  "detail": "The first with an amplifier. Played both sides of ten records.",
+  "source_url": "https://www.jukebox-world.de/Forum/Archiv/AMI/AMI_National.htm"
+ },
+ {
+  "name": "Audiophone",
+  "year": "1928",
+  "kind": "78 rpm",
+  "maker": "Seeburg",
+  "plays": "8 selections",
+  "detail": "Eight turntables on a wheel.",
+  "source_url": "https://wikiwand.com/en/Jukebox"
+ },
+ {
+  "name": "Debutante",
+  "year": "1933",
+  "kind": "78 rpm",
+  "maker": "Wurlitzer",
+  "plays": "10 selections",
+  "detail": "Wurlitzer's first, built around Homer Capehart's changer.",
+  "source_url": "https://www.jukebox-revival.eu/en/products/jukeboxes-6000/wurlitzer-6015"
+ },
+ {
+  "name": "Rex",
+  "year": "1937",
+  "kind": "78 rpm",
+  "maker": "Seeburg",
+  "plays": "20 selections",
+  "detail": "An Art Deco cabinet. One is in a National Park Service collection in St. Louis.",
+  "source_url": "https://www.nps.gov/jeff/blogs/Jukebox.htm"
+ },
+ {
+  "name": "Multiphone",
+  "year": "1939",
+  "kind": "Phone line",
+  "maker": "Shyvers",
+  "plays": "170 selections",
+  "detail": "No records inside. An operator across town played yours down the line.",
+  "source_url": "https://www.atlasobscura.com/articles/15099"
+ },
+ {
+  "name": "Panoram",
+  "year": "1940",
+  "kind": "Film",
+  "maker": "Mills",
+  "plays": "8 films",
+  "detail": "A 27-inch screen and a loop of eight Soundies. You got the next one.",
+  "source_url": "https://en.wikipedia.org/wiki/Panoram"
+ },
+ {
+  "name": "Model 1015",
+  "year": "1946",
+  "kind": "78 rpm",
+  "maker": "Wurlitzer",
+  "plays": "24 selections",
+  "detail": "The bubbler. 56,246 shipped in two years.",
+  "source_url": "https://americanheritage.com/wurlitzer-1015"
+ },
+ {
+  "name": "Model A",
+  "year": "1946",
+  "kind": "78 rpm",
+  "maker": "AMI",
+  "plays": "",
+  "detail": "The machine AMI says it first advertised as a \"jukebox\".",
+  "source_url": "https://amientertainment.com/our-story/"
+ },
+ {
+  "name": "M100A",
+  "year": "1949",
+  "kind": "78 rpm",
+  "maker": "Seeburg",
+  "plays": "100 selections",
+  "detail": "Fifty records on edge, either side. It ended the 24-selection era overnight.",
+  "source_url": "https://millsfield.sfomuseum.org/instagram/1729356467/"
+ },
+ {
+  "name": "M100B",
+  "year": "1950",
+  "kind": "45 rpm",
+  "maker": "Seeburg",
+  "plays": "100 selections",
+  "detail": "The first jukebox built only for 45s.",
+  "source_url": "https://arcadesathome.squarespace.com/1951-seeburg-m100-b"
+ },
+ {
+  "name": "M100C",
+  "year": "1952",
+  "kind": "45 rpm",
+  "maker": "Seeburg",
+  "plays": "100 selections",
+  "detail": "The cabinet in the Happy Days credits.",
+  "source_url": "https://en.wikipedia.org/wiki/Jukebox"
+ },
+ {
+  "name": "V200",
+  "year": "1955",
+  "kind": "45 rpm",
+  "maker": "Seeburg",
+  "plays": "200 selections",
+  "detail": "The first with a memory made of magnetic cores, 20 by 10.",
+  "source_url": "https://radiomuseum.org/r/seeburg_v200_x_jukebox.html"
+ },
+ {
+  "name": "Model 161",
+  "year": "1958",
+  "kind": "45 rpm",
+  "maker": "Seeburg",
+  "plays": "160 selections",
+  "detail": "Also offered with 200.",
+  "source_url": "https://millsfield.sfomuseum.org/instagram/1729356467/"
+ },
+ {
+  "name": "JAJ 200",
+  "year": "1959",
+  "kind": "45 rpm",
+  "maker": "AMI",
+  "plays": "200 selections",
+  "detail": "Close to 3,000 were made.",
+  "source_url": "https://artsandculture.google.com/asset/ami-jukebox-jaj-200-model/lAHzqSiDMhEuEQ"
+ },
+ {
+  "name": "Sega 1000",
+  "year": "1960",
+  "kind": "45 rpm",
+  "maker": "Nihon Kikai Seizo (Sega)",
+  "plays": "",
+  "detail": "Japan's first home-built jukebox. About 3,000 made by 1962.",
+  "source_url": "https://www.jukebox-world.de/Forum/Archiv/Welt/SEGA.pdf"
+ },
+ {
+  "name": "Scopitone",
+  "year": "1960",
+  "kind": "Film",
+  "maker": "Cameca",
+  "plays": "",
+  "detail": "Color films, and you could choose. French cafes got the country's biggest stars.",
+  "source_url": "https://en.wikipedia.org/wiki/Scopitone"
+ },
+ {
+  "name": "Continental",
+  "year": "1961",
+  "kind": "45 rpm",
+  "maker": "Rowe/AMI",
+  "plays": "",
+  "detail": "Designed by Jack Mell. The one with the glass dome.",
+  "source_url": "https://amientertainment.com/?p=3283"
+ },
+ {
+  "name": "LPC-1",
+  "year": "1962",
+  "kind": "33 rpm",
+  "maker": "Seeburg",
+  "plays": "",
+  "detail": "Built to play seven-inch LPs with several songs a side.",
+  "source_url": "https://radiomuseum.org/r/seeburg_tormat_control_center_tcc1.html"
+ },
+ {
+  "name": "434 Concerto",
+  "year": "1967",
+  "kind": "45 rpm",
+  "maker": "Rock-Ola",
+  "plays": "100 selections",
+  "detail": "Its insides appear in the last season of Happy Days.",
+  "source_url": "https://en.wikipedia.org/wiki/Jukebox"
+ },
+ {
+  "name": "Model 1050",
+  "year": "1973",
+  "kind": "45 rpm",
+  "maker": "Wurlitzer",
+  "plays": "",
+  "detail": "The last American Wurlitzer, in a deliberately old-fashioned cabinet.",
+  "source_url": "https://www.radiomuseum.org/forum/jukebox_history_of_jukeboxes_worldwide.html"
+ },
+ {
+  "name": "One More Time",
+  "year": "1986",
+  "kind": "45 rpm, later CD",
+  "maker": "Deutsche Wurlitzer",
+  "plays": "",
+  "detail": "A German-built look-alike of the 1015, made until 2013.",
+  "source_url": "https://www.jukebox-world.de/en/Jukebox-Parts-Europe/Deutsche-Wurlitzer/"
+ },
+ {
+  "name": "First CD jukebox",
+  "year": "1986",
+  "kind": "CD",
+  "maker": "Seeburg Phonograph Co.",
+  "plays": "",
+  "detail": "Built by a company former Seeburg employees started in 1984.",
+  "source_url": "https://en.wikipedia.org/wiki/Seeburg_Corporation"
+ },
+ {
+  "name": "Laser Star",
+  "year": "1993",
+  "kind": "CD",
+  "maker": "Rowe",
+  "plays": "",
+  "detail": "The best-selling CD machine of its day.",
+  "source_url": "https://amientertainment.com/?p=3283"
+ },
+ {
+  "name": "Digital Jukebox",
+  "year": "1998",
+  "kind": "Digital",
+  "maker": "TouchTunes",
+  "plays": "750 songs",
+  "detail": "A hard disk and a modem. 180 were in bars by the end of the year.",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0000894568/000100452299000013/0001004522-99-000013.txt"
+ },
+ {
+  "name": "Vinyl Rocket",
+  "year": "2016",
+  "kind": "45 rpm",
+  "maker": "Sound Leisure",
+  "plays": "140 selections",
+  "detail": "The first new record-playing jukebox in more than 20 years. Made in Leeds.",
+  "source_url": "https://soundleisure.com/product/rocket-vinyl-jukebox/"
+ },
+ {
+  "name": "Bubbler, vinyl",
+  "year": "",
+  "kind": "45 rpm",
+  "maker": "Rock-Ola",
+  "plays": "200 selections",
+  "detail": "Built in Torrance, California. One hundred singles.",
+  "source_url": "https://vimeo.com/395682969"
+ }
+]

@@ -1,0 +1,78 @@
+# The Jukebox: who owned it, how it worked and who got paid
+
+> An independent, cited guide to the jukebox: the 1889 nickel-in-the-slot phonograph, Wurlitzer and Seeburg, how the mechanism works, route operators, the mob hearings, royalties, Scopitone, TouchTunes and what an old one is worth.
+
+Independent cited field guide, 7,605 words, 146 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
+
+## Sections
+- [A nickel in the slot](https://jukebox.cold.fyi/nickel/): The first one went into a San Francisco saloon on November 23, 1889. It played one wax cylinder, through rubber tubes you held to your ears, and every listener paid separately. The jukebox was a business model before it was a machine.
+- [The word](https://jukebox.cold.fyi/name/): "Juke" comes from Black Southern speech, most likely by way of Gullah, where it meant something like rowdy or wicked. The people who built the machines hated the word and spent years calling them automatic phonographs. The customers won.
+- [The big four](https://jukebox.cold.fyi/golden/): For about 40 years, four American companies made nearly every jukebox on earth: Wurlitzer, Seeburg, Rock-Ola and AMI. Wurlitzer won the 1940s with a cabinet. Seeburg won the 1950s with a mechanism, and took the whole record business to 45 rpm with it.
+- [What the jukebox did to records](https://jukebox.cold.fyi/records/): In the Depression, people stopped buying records and kept spending nickels. Jukebox operators became the record companies' biggest customers, and then their market research. The first national charts for country and for rhythm and blues were jukebox charts.
+- [Inside the box](https://jukebox.cold.fyi/inside/): A jukebox is three machines in one cabinet: something that takes money and counts credits, something that remembers what was picked, and a robot arm that finds the record. The memory is the clever part. From 1955, Seeburg did it with the same magnetic cores as early computers.
+- [The route](https://jukebox.cold.fyi/route/): The bar never owned the jukebox. A local operator did, along with a few hundred others, and he came by every week to empty it, split the coins with the owner and swap the records. Those operators decided what small-town America heard.
+- [The racket](https://jukebox.cold.fyi/racket/): A jukebox is a box of untraceable coins in a bar. Organized crime noticed early. In 1958 and 1959 a US Senate committee, with Robert Kennedy asking the questions, spent months on who controlled the machines in Chicago, New York and a string of smaller cities.
+- [Who got paid](https://jukebox.cold.fyi/paid/): For 68 years, American songwriters got nothing when a jukebox played their song. The law said so. From 1978 operators paid $8 a machine a year, then $63, then a negotiated fee through an office in Nashville that closed in 2025.
+- [What it played](https://jukebox.cold.fyi/played/): Radio in the 1930s played what a network in New York thought suitable. A jukebox played whatever the people in that room would pay a nickel for. More than half of America's jukeboxes were in the South, and the music that came out of them is most of what happened next.
+- [Pictures and phone lines](https://jukebox.cold.fyi/pictures/): Twice, somebody put a movie screen on a jukebox, in 1940 and again in 1960. Both times it worked for a few years. And in Seattle, for 20 years, the jukebox was a telephone with a woman at the other end playing your record.
+- [The long fade](https://jukebox.cold.fyi/fade/): Nothing killed the jukebox. Television kept people home, radio DJs took over the job of breaking records, and a bar's worth of quarters went into video games. Two of the big four were gone by 1980. The machine itself changed format twice and kept going.
+- [The screen on the wall](https://jukebox.cold.fyi/digital/): The jukebox in most American bars today is a touchscreen with an internet connection, and most of the people using it never touch it. They pick from their phone. You can pay more to go first, the bar can block songs, and the bartender has a button that skips yours.
+- [Elsewhere](https://jukebox.cold.fyi/world/): The jukebox was an American export, and most countries first met it through American soldiers. Britain kept the imports out, so it built its own. Japan did the same, and the company that built Japan's first one is better known now for a hedgehog.
+- [Keeping one](https://jukebox.cold.fyi/keeping/): An old jukebox is a 300-pound machine with a tube amplifier, a hundred moving parts and 70-year-old grease. Budget for the restoration, not the purchase. The good news is that parts, manuals and people who know them are all still around.
+- [The odd stuff](https://jukebox.cold.fyi/odd/): Students once paid a jukebox to shut up. The most famous jukebox on television was two different machines. And the busiest night of the year for the modern ones is the Wednesday before Thanksgiving.
+
+## Tools and data
+- Famous jukeboxes: every landmark machine from 1889 to today: https://jukebox.cold.fyi/machines/ (data https://jukebox.cold.fyi/machines.json)
+- Jukeboxes in numbers: machines, records, royalties and money: https://jukebox.cold.fyi/numbers/ (data https://jukebox.cold.fyi/numbers.json)
+- Every passage with its heading, link and plain text: https://jukebox.cold.fyi/finds.json
+- https://jukebox.cold.fyi/sections.json, https://jukebox.cold.fyi/sources.json, https://jukebox.cold.fyi/timeline.json
+- Everything on one page: https://jukebox.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: who keeps the time
+- https://horn.cold.fyi/ - The Horn: who honks, and what it means
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

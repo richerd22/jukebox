@@ -1,0 +1,62 @@
+[
+ {
+  "q": "Who invented the jukebox?",
+  "a": "Louis Glass and William Arnold put a coin-operated Edison phonograph in a San Francisco saloon on November 23, 1889. The first machine that let you choose a record was John Gabel's, in 1906.",
+  "section": "nickel"
+ },
+ {
+  "q": "Why is it called a jukebox?",
+  "a": "From the juke joint, a Black Southern roadside bar. The word most likely comes from Gullah, where juke meant rowdy or disorderly. It first appeared in print in 1939.",
+  "section": "name"
+ },
+ {
+  "q": "Who owns the jukebox in a bar?",
+  "a": "Usually a local operator, not the bar. The operator supplies and services the machine and splits the takings with the owner, most often half and half.",
+  "section": "route"
+ },
+ {
+  "q": "Did jukeboxes pay royalties to songwriters?",
+  "a": "Not in the United States until 1978. A 1909 law exempted coin machines. From 1978 operators paid $8 a machine a year, rising to $63 by 1987.",
+  "section": "paid"
+ },
+ {
+  "q": "Why doesn't a jukebox play songs in the order chosen?",
+  "a": "A mechanical jukebox stores a yes or no for each record and plays them in the order its mechanism reaches them.",
+  "section": "inside"
+ },
+ {
+  "q": "How does a diner table jukebox work?",
+  "a": "It is a remote control called a wallbox. It sends electrical pulses to the real jukebox elsewhere in the building.",
+  "section": "inside"
+ },
+ {
+  "q": "Can you pay to skip the line on a digital jukebox?",
+  "a": "Yes. TouchTunes sells Fast Pass, which plays your song sooner, and from December 2026 Hyper Pass, which goes ahead of Fast Pass. Bars can turn it off.",
+  "section": "digital"
+ },
+ {
+  "q": "Can a bar block songs on its jukebox?",
+  "a": "Yes. Owners can block songs, artists, albums or styles, and staff can skip the song that is playing.",
+  "section": "digital"
+ },
+ {
+  "q": "What is the most famous jukebox?",
+  "a": "The Wurlitzer 1015 of 1946, with its arch of colored light and bubble tubes. Wurlitzer shipped 56,246 in two years.",
+  "section": "golden"
+ },
+ {
+  "q": "Does anybody still make jukeboxes that play records?",
+  "a": "Rock-Ola in California and Sound Leisure in England.",
+  "section": "digital"
+ },
+ {
+  "q": "How many jukeboxes were there at the peak?",
+  "a": "About 700,000 to 750,000 in the United States in the mid-1950s.",
+  "section": "records"
+ },
+ {
+  "q": "Was the mob really in the jukebox business?",
+  "a": "In some cities, yes. A US Senate committee held months of hearings on it in 1958 and 1959. Most operators were small family firms.",
+  "section": "racket"
+ }
+]

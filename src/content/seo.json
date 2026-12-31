@@ -1,0 +1,142 @@
+{
+ "title": "The Jukebox: who owned it, how it worked and who got paid",
+ "description": "An independent, cited guide to the jukebox: the 1889 nickel-in-the-slot phonograph, Wurlitzer and Seeburg, how the mechanism works, route operators, the mob hearings, royalties, Scopitone, TouchTunes and what an old one is worth.",
+ "faq": [
+  {
+   "q": "Who invented the jukebox?",
+   "a": "Louis Glass and William Arnold put a coin-operated Edison phonograph in a San Francisco saloon on November 23, 1889. The first machine that let you choose a record was John Gabel's, in 1906."
+  },
+  {
+   "q": "Why is it called a jukebox?",
+   "a": "From the juke joint, a Black Southern roadside bar. The word most likely comes from Gullah, where juke meant rowdy or disorderly. It first appeared in print in 1939."
+  },
+  {
+   "q": "Who owns the jukebox in a bar?",
+   "a": "Usually a local operator, not the bar. The operator supplies and services the machine and splits the takings with the owner, most often half and half."
+  },
+  {
+   "q": "Did jukeboxes pay royalties to songwriters?",
+   "a": "Not in the United States until 1978. A 1909 law exempted coin machines. From 1978 operators paid $8 a machine a year, rising to $63 by 1987."
+  },
+  {
+   "q": "Why doesn't a jukebox play songs in the order chosen?",
+   "a": "A mechanical jukebox stores a yes or no for each record and plays them in the order its mechanism reaches them."
+  },
+  {
+   "q": "How does a diner table jukebox work?",
+   "a": "It is a remote control called a wallbox. It sends electrical pulses to the real jukebox elsewhere in the building."
+  }
+ ],
+ "titles": {
+  "nickel": "Who invented the jukebox? The 1889 nickel-in-the-slot phonograph",
+  "name": "Why is it called a jukebox? Where the word juke comes from",
+  "golden": "Wurlitzer, Seeburg, Rock-Ola, AMI: the big four jukebox makers",
+  "records": "How jukeboxes saved the record business and built the charts",
+  "inside": "How a jukebox works: selection, memory, wallboxes, title strips",
+  "route": "Who owns the jukebox in a bar? Operators, routes and the split",
+  "racket": "The mob and the jukebox: rackets and the 1959 Senate hearings",
+  "paid": "Jukebox royalties: the 1909 exemption, the $8 license, the JLO",
+  "played": "What jukeboxes played: blues, country, rock and roll, the war",
+  "pictures": "Panoram, Scopitone, Multiphone: film and telephone jukeboxes",
+  "fade": "Why jukeboxes declined: Wurlitzer, Seeburg and the CD years",
+  "digital": "Digital jukeboxes: TouchTunes, Fast Pass, blocked songs, money",
+  "world": "Jukeboxes in Britain, Japan and Germany: BAL-AMi, Sega, NSM",
+  "keeping": "Buying and restoring an old jukebox: value, parts, what breaks",
+  "odd": "Silent records, Happy Days and other jukebox oddities"
+ },
+ "noticed": [
+  [
+   "The songs came out in the wrong order",
+   "/inside/#why-doesn-t-a-jukebox-play-songs-in-the-order-people-chose-them"
+  ],
+  [
+   "Somebody paid to go ahead of me",
+   "/digital/#can-you-pay-to-skip-the-line-on-a-jukebox"
+  ],
+  [
+   "There's a tiny jukebox at my table",
+   "/inside/#how-does-the-little-jukebox-at-the-diner-table-work"
+  ],
+  [
+   "The bartender skipped my song",
+   "/digital/#can-a-bar-block-songs-on-its-jukebox"
+  ],
+  [
+   "A guy comes on Tuesdays with a key",
+   "/route/#who-owns-the-jukebox-in-a-bar"
+  ],
+  [
+   "The one with the bubbles",
+   "/golden/#what-makes-the-bubbles-in-a-wurlitzer"
+  ],
+  [
+   "Why \"juke\"?",
+   "/name/#where-does-the-word-jukebox-come-from"
+  ],
+  [
+   "They said the mob ran them",
+   "/racket/#why-was-the-mob-interested-in-jukeboxes"
+  ],
+  [
+   "Did the songwriter get my quarter?",
+   "/paid/#did-jukeboxes-pay-royalties"
+  ],
+  [
+   "It was a dollar a song",
+   "/digital/#what-does-a-song-cost-on-a-digital-jukebox"
+  ],
+  [
+   "There was one with a movie screen",
+   "/pictures/#was-there-a-jukebox-that-played-films"
+  ],
+  [
+   "I found one in a barn",
+   "/keeping/#what-is-an-old-jukebox-worth"
+  ],
+  [
+   "You could buy silence",
+   "/odd/#could-you-pay-a-jukebox-to-be-quiet"
+  ],
+  [
+   "Sega made jukeboxes?",
+   "/world/#did-sega-really-start-with-jukeboxes"
+  ],
+  [
+   "Why 45s?",
+   "/golden/#why-are-45s-tied-to-jukeboxes"
+  ],
+  [
+   "Someone played a song from another state",
+   "/digital/#can-someone-play-a-song-in-a-bar-they-aren-t-in"
+  ],
+  [
+   "The letters skip I and O",
+   "/inside/#what-happens-when-you-press-b7"
+  ],
+  [
+   "It played records over the phone",
+   "/pictures/#what-was-the-telephone-jukebox"
+  ]
+ ],
+ "aliases": {
+  "why-doesn-t-a-jukebox-play-songs-in-the-order-people-chose-them": "queue wrong order sequence random my song played last",
+  "can-you-pay-to-skip-the-line-on-a-jukebox": "fast pass hyper pass play next jump queue priority touchtunes",
+  "how-does-the-little-jukebox-at-the-diner-table-work": "wallbox wall box booth tabletop table remote seeburg wall-o-matic",
+  "can-a-bar-block-songs-on-its-jukebox": "banned skipped filter bartender remote blocked removed",
+  "who-owns-the-jukebox-in-a-bar": "operator route vendor rental lease owner",
+  "how-is-jukebox-money-split": "revenue share commission percentage 50 50 how much does a bar make earn profit owner cut",
+  "what-makes-the-bubbles-in-a-wurlitzer": "bubble tubes bubbler lights colors 1015",
+  "did-jukeboxes-pay-royalties": "ascap bmi license fee songwriter copyright",
+  "what-is-an-old-jukebox-worth": "value price sell antique vintage appraisal",
+  "what-goes-wrong-with-an-old-jukebox": "repair fix restore broken amplifier hum stuck",
+  "how-did-a-1950s-jukebox-remember-your-selection": "tormat memory pins core selector",
+  "what-does-a-song-cost-on-a-digital-jukebox": "credits price touchtunes expensive",
+  "does-anybody-still-make-jukeboxes-that-play-records": "new vinyl jukebox buy rock-ola sound leisure",
+  "could-you-pay-a-jukebox-to-be-quiet": "silent record silence hush blank",
+  "where-does-the-word-jukebox-come-from": "called name origin why juke meaning etymology",
+  "why-was-the-mob-interested-in-jukeboxes": "mafia gangster gangsters organized crime outfit",
+  "what-is-the-most-famous-jukebox": "wurlitzer 1015 bubbler model iconic classic",
+  "who-invented-the-jukebox": "first earliest inventor 1889 oldest",
+  "why-are-45s-tied-to-jukeboxes": "45 rpm seven inch single"
+ }
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "q": "How did people hear the first jukebox, in 1889?",
+  "options": [
+   "A brass horn",
+   "Rubber listening tubes",
+   "A loudspeaker",
+   "Headphones"
+  ],
+  "answer": 1,
+  "why": "There was no amplifier yet. Four tubes, four coin slots.",
+  "section": "nickel"
+ },
+ {
+  "q": "Who usually owns the jukebox in a bar?",
+  "options": [
+   "The bar",
+   "The record label",
+   "A local operator",
+   "The brewery"
+  ],
+  "answer": 2,
+  "why": "The operator places it, services it and splits the coins.",
+  "section": "route"
+ },
+ {
+  "q": "What did US jukeboxes pay songwriters per play before 1978?",
+  "options": [
+   "Two cents",
+   "A nickel",
+   "One percent",
+   "Nothing"
+  ],
+  "answer": 3,
+  "why": "A 1909 law exempted coin machines.",
+  "section": "paid"
+ },
+ {
+  "q": "What made the Seeburg M100A a sensation in 1949?",
+  "options": [
+   "Bubble tubes",
+   "Stereo sound",
+   "100 selections",
+   "A screen"
+  ],
+  "answer": 2,
+  "why": "Rivals offered 24.",
+  "section": "golden"
+ },
+ {
+  "q": "Where does 'juke' most likely come from?",
+  "options": [
+   "A brand name",
+   "Gullah",
+   "A French word",
+   "A dance step"
+  ],
+  "answer": 1,
+  "why": "It meant rowdy or disorderly.",
+  "section": "name"
+ },
+ {
+  "q": "What was inside a Shyvers Multiphone?",
+  "options": [
+   "24 records",
+   "A film projector",
+   "A tape",
+   "No music at all"
+  ],
+  "answer": 3,
+  "why": "It was a phone line to a studio where an operator played your record.",
+  "section": "pictures"
+ },
+ {
+  "q": "What did University of Detroit students add to their jukebox in 1959?",
+  "options": [
+   "Silent records",
+   "Opera",
+   "Lectures",
+   "A second coin slot"
+  ],
+  "answer": 0,
+  "why": "A dime bought a few minutes of quiet.",
+  "section": "odd"
+ },
+ {
+  "q": "Which company built Japan's first home-made jukebox?",
+  "options": [
+   "Sony",
+   "Sega",
+   "Yamaha",
+   "Nintendo"
+  ],
+  "answer": 1,
+  "why": "The Sega 1000, in 1960.",
+  "section": "world"
+ },
+ {
+  "q": "What does a wallbox contain?",
+  "options": [
+   "Ten records",
+   "A small speaker and records",
+   "No records",
+   "A tape loop"
+  ],
+  "answer": 2,
+  "why": "It's a remote control for the real machine.",
+  "section": "inside"
+ },
+ {
+  "q": "When did the last American Wurlitzer jukebox come off the line?",
+  "options": [
+   "1959",
+   "1974",
+   "1986",
+   "2013"
+  ],
+  "answer": 1,
+  "why": "April 30, 1974. The German arm kept going to 2013.",
+  "section": "fade"
+ }
+]

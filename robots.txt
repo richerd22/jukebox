@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jukebox.cold.fyi/sitemap.xml
