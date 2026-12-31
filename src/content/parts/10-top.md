@@ -15,7 +15,7 @@ You'll see "Crazy" named as the winner every few years as if it had just happene
 
 The operators. Their trade body, the Amusement and Music Operators Association, asked more than 1,600 members for the first list, to mark the hundredth birthday of the jukebox.[^juk-dave] So it's an expert opinion about what earned money, from people who changed the records themselves. Nobody ever added up the plays.
 
-They couldn't have. Each machine had [its own counters](/route/), and they were read, written down and thrown away for 50 years.
+They couldn't have. Each machine had [its own counters](/route/), and nobody kept all the readings.
 
 ### What else was on it?
 

@@ -43,7 +43,9 @@
   "world": "Jukeboxes in Britain, Japan and Germany: BAL-AMi, Sega, NSM",
   "keeping": "Buying and restoring an old jukebox: value, parts, what breaks",
   "odd": "Silent records, Happy Days and other jukebox oddities",
-  "top": "The most played jukebox songs of all time, and who counted"
+  "top": "The most played jukebox songs of all time, and who counted",
+  "now": "Most played jukebox songs of 2026: what bars are playing now",
+  "prank": "Jukebox pranks: \"What's New Pussycat?\" and songs bars banned"
  },
  "noticed": [
   [
@@ -121,6 +123,14 @@
   [
    "\"Crazy\" is always on",
    "/top/#why-is-a-slow-song-at-the-top"
+  ],
+  [
+   "Someone played the same song 20 times",
+   "/prank/#what-is-the-what-s-new-pussycat-jukebox-joke"
+  ],
+  [
+   "Every bar plays the same four songs",
+   "/now/#which-old-songs-do-people-still-play"
   ]
  ],
  "aliases": {
@@ -129,7 +139,7 @@
   "how-does-the-little-jukebox-at-the-diner-table-work": "wallbox wall box booth tabletop table remote seeburg wall-o-matic",
   "can-a-bar-block-songs-on-its-jukebox": "banned skipped filter bartender remote blocked removed",
   "who-owns-the-jukebox-in-a-bar": "operator route vendor rental lease owner",
-  "how-is-jukebox-money-split": "revenue share commission percentage 50 50 how much does a bar make earn profit owner cut",
+  "how-is-jukebox-money-split": "revenue share commission percentage 50 50 how much does a bar make earn profit owner cut how much does a bar make from a jukebox percent cut",
   "what-makes-the-bubbles-in-a-wurlitzer": "bubble tubes bubbler lights colors 1015",
   "did-jukeboxes-pay-royalties": "ascap bmi license fee songwriter copyright",
   "what-is-an-old-jukebox-worth": "value price sell antique vintage appraisal",
@@ -138,11 +148,13 @@
   "what-does-a-song-cost-on-a-digital-jukebox": "credits price touchtunes expensive",
   "does-anybody-still-make-jukeboxes-that-play-records": "new vinyl jukebox buy rock-ola sound leisure",
   "could-you-pay-a-jukebox-to-be-quiet": "silent record silence hush blank",
-  "where-does-the-word-jukebox-come-from": "called name origin why juke meaning etymology",
+  "where-does-the-word-jukebox-come-from": "called name origin why juke meaning etymology why is it called jukebox",
   "why-was-the-mob-interested-in-jukeboxes": "mafia gangster gangsters organized crime outfit",
   "what-is-the-most-famous-jukebox": "wurlitzer 1015 bubbler model iconic classic",
-  "who-invented-the-jukebox": "first earliest inventor 1889 oldest",
+  "who-invented-the-jukebox": "first earliest inventor 1889 oldest first jukebox",
   "why-are-45s-tied-to-jukeboxes": "45 rpm seven inch single",
-  "what-is-the-most-played-jukebox-song-of-all-time": " top 40 crazy patsy cline hound dog list"
+  "what-is-the-most-played-jukebox-song-of-all-time": " top 40 crazy patsy cline hound dog list",
+  "what-is-the-most-played-song-on-jukeboxes-now": "touchtunes 2026 top songs chart ella langley",
+  "what-is-the-what-s-new-pussycat-jukebox-joke": "mulaney tom jones diner prank same song over and over"
  }
 }

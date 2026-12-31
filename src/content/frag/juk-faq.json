@@ -63,5 +63,10 @@
   "q": "What is the most played jukebox song of all time?",
   "a": "By the operators' own list, \"Hound Dog\" in 1989 and \"Crazy\" about 10 years later. Both were votes, not counts.",
   "section": "top"
+ },
+ {
+  "q": "What is the most played song on jukeboxes in 2026?",
+  "a": "\"Choosin' Texas\" by Ella Langley, with nearly three million plays on TouchTunes machines.",
+  "section": "now"
  }
 ]

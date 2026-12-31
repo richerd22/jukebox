@@ -2,7 +2,7 @@
 
 > An independent, cited guide to the jukebox: the 1889 nickel-in-the-slot phonograph, Wurlitzer and Seeburg, how the mechanism works, route operators, the mob hearings, royalties, Scopitone, TouchTunes and what an old one is worth.
 
-Independent cited field guide, 8,063 words, 153 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
+Independent cited field guide, 8,687 words, 161 sources, updated December 2026. Independent. Not affiliated with any maker, operator, label, licensing body or venue. General information, not legal advice. Fees and rules change.
 
 ## Sections
 - [A nickel in the slot](https://jukebox.cold.fyi/nickel/): The first one went into a San Francisco saloon on November 23, 1889. It played one wax cylinder, through rubber tubes you held to your ears, and every listener paid separately. The jukebox was a business model before it was a machine.
@@ -18,6 +18,8 @@ Independent cited field guide, 8,063 words, 153 sources, updated December 2026. 
 - [Pictures and phone lines](https://jukebox.cold.fyi/pictures/): Twice, somebody put a movie screen on a jukebox, in 1940 and again in 1960. Both times it worked for a few years. And in Seattle, for 20 years, the jukebox was a telephone with a woman at the other end playing your record.
 - [The long fade](https://jukebox.cold.fyi/fade/): Nothing killed the jukebox. Television kept people home, radio DJs took over the job of breaking records, and a bar's worth of quarters went into video games. Two of the big four were gone by 1980. The machine itself changed format twice and kept going.
 - [The screen on the wall](https://jukebox.cold.fyi/digital/): The jukebox in most American bars today is a touchscreen with an internet connection, and most of the people using it never touch it. They pick from their phone. You can pay more to go first, the bar can block songs, and the bartender has a button that skips yours.
+- [What's playing tonight](https://jukebox.cold.fyi/now/): Nobody ever [counted the old jukeboxes](/top/). The new ones count everything. In the year to September 2026 the most played song in American bars was "Choosin' Texas," with nearly three million plays, and the old songs were exactly the ones you'd guess.
+- [The jukebox as a weapon](https://jukebox.cold.fyi/prank/): For the price of a drink, a jukebox lets one person control a room full of strangers. People worked out very early what else that was good for.
 - [Elsewhere](https://jukebox.cold.fyi/world/): The jukebox was an American export, and most countries first met it through American soldiers. Britain kept the imports out, so it built its own. Japan did the same, and the company that built Japan's first one is better known now for a hedgehog.
 - [Keeping one](https://jukebox.cold.fyi/keeping/): An old jukebox is a 300-pound machine with a tube amplifier, a hundred moving parts and 70-year-old grease. Budget for the restoration, not the purchase. The good news is that parts, manuals and people who know them are all still around.
 - [The odd stuff](https://jukebox.cold.fyi/odd/): Students once paid a jukebox to shut up. The most famous jukebox on television was two different machines. And the busiest night of the year for the modern ones is the Wednesday before Thanksgiving.
@@ -32,6 +34,7 @@ Independent cited field guide, 8,063 words, 153 sources, updated December 2026. 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://trailer.cold.fyi/ - The Trailer: how movie trailers work
 - https://slot.cold.fyi/ - The Slot: how slot machines work
 - https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
 - https://encore.cold.fyi/ - The Encore: why bands leave and come back

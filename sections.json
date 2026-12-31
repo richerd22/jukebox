@@ -192,7 +192,7 @@
   "title": "The all-time top 40",
   "short": "In 1989 the people who empty the coin boxes voted on the biggest jukebox records ever. Ten years later they changed their minds about first place. Neither list counted a single coin.",
   "url": "https://jukebox.cold.fyi/top/",
-  "words": 380,
+  "words": 374,
   "sources": [
    1,
    80,
@@ -283,6 +283,36 @@
  },
  {
   "n": 14,
+  "slug": "now",
+  "title": "What's playing tonight",
+  "short": "Nobody ever [counted the old jukeboxes](/top/). The new ones count everything. In the year to September 2026 the most played song in American bars was \"Choosin' Texas,\" with nearly three million plays, and the old songs were exactly the ones you'd guess.",
+  "url": "https://jukebox.cold.fyi/now/",
+  "words": 297,
+  "sources": [
+   118,
+   124,
+   125,
+   126,
+   127,
+   128
+  ]
+ },
+ {
+  "n": 15,
+  "slug": "prank",
+  "title": "The jukebox as a weapon",
+  "short": "For the price of a drink, a jukebox lets one person control a room full of strangers. People worked out very early what else that was good for.",
+  "url": "https://jukebox.cold.fyi/prank/",
+  "words": 333,
+  "sources": [
+   118,
+   129,
+   130,
+   131
+  ]
+ },
+ {
+  "n": 16,
   "slug": "world",
   "title": "Elsewhere",
   "short": "The jukebox was an American export, and most countries first met it through American soldiers. Britain kept the imports out, so it built its own. Japan did the same, and the company that built Japan's first one is better known now for a hedgehog.",
@@ -293,22 +323,22 @@
    33,
    76,
    101,
-   124,
-   125,
-   126,
-   127,
-   128,
-   129,
-   130,
-   131,
    132,
    133,
    134,
-   135
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143
   ]
  },
  {
-  "n": 15,
+  "n": 17,
   "slug": "keeping",
   "title": "Keeping one",
   "short": "An old jukebox is a 300-pound machine with a tube amplifier, a hundred moving parts and 70-year-old grease. Budget for the restoration, not the purchase. The good news is that parts, manuals and people who know them are all still around.",
@@ -321,26 +351,7 @@
    49,
    51,
    101,
-   136,
-   137,
-   138,
-   139,
-   140,
-   141,
-   142,
-   143,
-   144
-  ]
- },
- {
-  "n": 16,
-  "slug": "odd",
-  "title": "The odd stuff",
-  "short": "Students once paid a jukebox to shut up. The most famous jukebox on television was two different machines. And the busiest night of the year for the modern ones is the Wednesday before Thanksgiving.",
-  "url": "https://jukebox.cold.fyi/odd/",
-  "words": 368,
-  "sources": [
-   33,
+   144,
    145,
    146,
    147,
@@ -348,8 +359,27 @@
    149,
    150,
    151,
-   152,
-   153
+   152
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "odd",
+  "title": "The odd stuff",
+  "short": "Students once paid a jukebox to shut up. The most famous jukebox on television was two different machines. And the busiest night of the year for the modern ones is the Wednesday before Thanksgiving.",
+  "url": "https://jukebox.cold.fyi/odd/",
+  "words": 368,
+  "sources": [
+   33,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161
   ]
  }
 ]

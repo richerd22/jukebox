@@ -118,5 +118,29 @@
   "answer": 1,
   "why": "April 30, 1974. The German arm kept going to 2013.",
   "section": "fade"
+ },
+ {
+  "q": "What was the most played TouchTunes song of 2026?",
+  "options": [
+   "\"Crazy\"",
+   "\"Choosin' Texas\"",
+   "\"Hound Dog\"",
+   "\"Sweet Caroline\""
+  ],
+  "answer": 1,
+  "why": "Nearly three million plays.",
+  "section": "now"
+ },
+ {
+  "q": "How many times did John Mulaney say he played one song in a diner?",
+  "options": [
+   "3",
+   "7",
+   "21",
+   "100"
+  ],
+  "answer": 2,
+  "why": "With one decoy.",
+  "section": "prank"
  }
 ]

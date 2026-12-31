@@ -739,180 +739,228 @@
  },
  {
   "n": 124,
+  "key": "juk-hypebot",
+  "title": "Hypebot: Most played songs in bars and venues, TouchTunes 2026",
+  "url": "https://www.hypebot.com/most-played-songs-in-bars-and-venues-2026-touchtunes-charts/"
+ },
+ {
+  "n": 125,
+  "key": "juk-ttyear",
+  "title": "TouchTunes: 2026 year-end charts",
+  "url": "https://www.touchtunes.com/touchtunes-year-end-charts-reveal-americas-top-soundtracks"
+ },
+ {
+  "n": 126,
+  "key": "juk-asw",
+  "title": "American Songwriter: The most-played songs in American bars in 2026",
+  "url": "https://americansongwriter.com/forget-spotify-wrapped-these-were-the-most-played-songs-in-american-bars-in-2026-and-a-53-year-old-southern-rock-classic-is-still-a-favorite/"
+ },
+ {
+  "n": 127,
+  "key": "juk-cchord",
+  "title": "Country Chord: TouchTunes' top artists and songs of 2026",
+  "url": "https://countrychord.com/touch-tunes-reveals-their-top-artists-and-most-played-songs-of-2026-morgan-wallen-toby-keith-ella-langley-lead-dolly-parton-makes-first-appearance/"
+ },
+ {
+  "n": 128,
+  "key": "juk-across",
+  "title": "Across the Country: TouchTunes 2026 country charts",
+  "url": "https://www.acrossthecountry.com/country-music-blog/touchtunes-2026-year-end-charts"
+ },
+ {
+  "n": 129,
+  "key": "juk-wpussy",
+  "title": "Wikipedia: What's New Pussycat? (song)",
+  "url": "https://en.wikipedia.org/wiki/What%27s_New_Pussycat%3F_(song)"
+ },
+ {
+  "n": 130,
+  "key": "juk-fark",
+  "title": "Fark: Forum thread on jukebox choices (2024)",
+  "url": "https://www.fark.com/comments/13364366/Man-is-dragged-out-of-a-bar-at-1-am-beaten-up-over-his-song-selection-at-jukebox-Thats-last-time-hell-pick-___________________"
+ },
+ {
+  "n": 131,
+  "key": "juk-nprban",
+  "title": "NPR: Wait Wait, on a pub that banned \"Sweet Caroline\" (2020)",
+  "url": "https://www.npr.org/transcripts/900362651"
+ },
+ {
+  "n": 132,
   "key": "juk-horn",
   "title": "Westminster Papers in Communication and Culture: Review of Juke Box Britain, by Adrian Horn",
   "url": "https://westminsterpapers.org/article/179/galley/3556/download"
  },
  {
-  "n": 125,
+  "n": 133,
   "key": "juk-lancs",
   "title": "Lancaster University: The Jukebox Project",
   "url": "https://wp.lancs.ac.uk/jukebox/?p=438"
  },
  {
-  "n": 126,
+  "n": 134,
   "key": "juk-beamish",
   "title": "Beamish Museum: The jukebox in the collection",
   "url": "https://www.beamish.org.uk/?p=12204"
  },
  {
-  "n": 127,
+  "n": 135,
   "key": "juk-lonmus",
   "title": "London Museum: BAL-AMi jukebox, 1958",
   "url": "https://londonmuseum.org.uk/collections/v/object-124747/jukebox"
  },
  {
-  "n": 128,
+  "n": 136,
   "key": "juk-wbalami",
   "title": "Wikipedia: BAL-AMi Jukeboxes",
   "url": "https://en.wikipedia.org/wiki/BAL-AMi_Jukeboxes"
  },
  {
-  "n": 129,
+  "n": 137,
   "key": "juk-the",
   "title": "Times Higher Education: Juke Box Britain (review)",
   "url": "https://www.timeshighereducation.com/node/81621"
  },
  {
-  "n": 130,
+  "n": 138,
   "key": "juk-nms",
   "title": "National Museums Scotland: Chantal Meteor 200 jukebox",
   "url": "https://nms.ac.uk/explore-our-collections/stories/science-and-technology/chantal-meteor-200-jukebox"
  },
  {
-  "n": 131,
+  "n": 139,
   "key": "juk-wsega",
   "title": "Wikipedia: Sega",
   "url": "https://en.wikipedia.org/wiki/Sega"
  },
  {
-  "n": 132,
+  "n": 140,
   "key": "juk-segajp",
   "title": "Sega: Company timeline",
   "url": "https://sega.jp/history/companyTimeline/en"
  },
  {
-  "n": 133,
+  "n": 141,
   "key": "juk-jwsega",
   "title": "Jukebox-World: The Sega 1000 (PDF)",
   "url": "https://www.jukebox-world.de/Forum/Archiv/Welt/SEGA.pdf"
  },
  {
-  "n": 134,
+  "n": 142,
   "key": "juk-segaretro",
   "title": "Sega Retro: Rock-Ola",
   "url": "https://segaretro.org/Rock-Ola"
  },
  {
-  "n": 135,
+  "n": 143,
   "key": "juk-360b",
   "title": "360 Degree Sound: Flat fee vs. percentage of revenue?",
   "url": "https://360degreesound.com/?p=633"
  },
  {
-  "n": 136,
+  "n": 144,
   "key": "juk-ak",
   "title": "AudioKarma forum: Wurlitzer jukebox",
   "url": "https://audiokarma.org/forums/threads/wurlitzer-jukebox.194975/"
  },
  {
-  "n": 137,
+  "n": 145,
   "key": "juk-pinside",
   "title": "Pinside forum: Jukebox owners and collectors",
   "url": "https://pinside.com/pinball/forum/topic/jukebox-owners-collectors/page/4"
  },
  {
-  "n": 138,
+  "n": 146,
   "key": "juk-acj",
   "title": "alt.collecting.juke-boxes: First service after fifty years",
   "url": "https://groups.google.com/g/alt.collecting.juke-boxes/c/CUcVEkqNfM8"
  },
  {
-  "n": 139,
+  "n": 147,
   "key": "juk-jwami2",
   "title": "Jukebox-World: Parts for AMI and Rowe/AMI",
   "url": "https://www.jukebox-world.de/en/Jukebox-Parts-USA-oxid/AMI-Rowe-AMI/"
  },
  {
-  "n": 140,
+  "n": 148,
   "key": "juk-rorestore",
   "title": "Rock-Ola: How we restore our vintage jukeboxes",
   "url": "https://www.rock-ola.com/blogs/news/how-we-restore-our-vintage-jukeboxes"
  },
  {
-  "n": 141,
+  "n": 149,
   "key": "juk-rovimeo",
   "title": "Rock-Ola: The authentic vinyl 45 jukebox",
   "url": "https://vimeo.com/395682969"
  },
  {
-  "n": 142,
+  "n": 150,
   "key": "juk-slprice",
   "title": "Sound Leisure: Rocket vinyl jukebox, Black Ash",
   "url": "https://soundleisure.com/?p=8149"
  },
  {
-  "n": 143,
+  "n": 151,
   "key": "juk-replay1015",
   "title": "RePlay Magazine: Jukebox - the Wurlitzer 1015",
   "url": "https://replaymag.com/?p=22520"
  },
  {
-  "n": 144,
+  "n": 152,
   "key": "juk-balami",
   "title": "BAL-AMi Jukeboxes: A celebration",
   "url": "https://www.bal-ami.com/"
  },
  {
-  "n": 145,
+  "n": 153,
   "key": "juk-midaily",
   "title": "The Michigan Daily, October 15, 1959: Silent records",
   "url": "https://digital.bentley.umich.edu/midaily/mdp.39015071754357/185"
  },
  {
-  "n": 146,
+  "n": 154,
   "key": "juk-variety",
   "title": "Variety, January 1959: The silent record",
   "url": "https://lantern.mediahist.org/catalog/variety213-1959-01_0455"
  },
  {
-  "n": 147,
+  "n": 155,
   "key": "juk-spin",
   "title": "Spin: Silent albums",
   "url": "https://www.spinmagazine.com/2021/03/silent-albums/"
  },
  {
-  "n": 148,
+  "n": 156,
   "key": "juk-ieee",
   "title": "IEEE History Center: Electrical technologies in the movies - jukeboxes",
   "url": "https://ieeecincinnati.org/?p=84"
  },
  {
-  "n": 149,
+  "n": 157,
   "key": "juk-replay17",
   "title": "RePlay Magazine: TouchTunes celebrates another National Juke Day (2017)",
   "url": "https://www.replaymag.com/touchtunes-celebrates-another-national-juke-day/"
  },
  {
-  "n": 150,
+  "n": 158,
   "key": "juk-vtnjd",
   "title": "Vending Times: TouchTunes introduces National Jukebox Day (2016)",
   "url": "https://www.vendingtimes.com/news/touchtunes-and-calendar-organization-introduce-national-jukebox-day-touchtunes-ceo-looks-at-industrys-future/"
  },
  {
-  "n": 151,
+  "n": 159,
   "key": "juk-rohist",
   "title": "Rock-Ola: History",
   "url": "https://www.rock-ola.com/pages/history"
  },
  {
-  "n": 152,
+  "n": 160,
   "key": "juk-replayline",
   "title": "RePlay Magazine: Rock-Ola's line is rocking",
   "url": "https://replaymag.com/rock-olas-line-is-rocking"
  },
  {
-  "n": 153,
+  "n": 161,
   "key": "juk-mystic2",
   "title": "Mystic Stamp Company: US #2911, the 1995 juke box coil stamp",
   "url": "https://info.mysticstamp.com/this-day-in-history-november-23-1889/"
