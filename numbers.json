@@ -96,6 +96,14 @@
   "source_url": "https://americanheritage.com/wurlitzer-1015"
  },
  {
+  "name": "A yearly jukebox fee, New Kensington, Pennsylvania",
+  "year": "1946",
+  "kind": "Money",
+  "figure": "$25",
+  "detail": "With a fine for not paying.",
+  "source_url": "https://www.courtlistener.com/opinion/6509727/adams-v-city-of-new-kensington/"
+ },
+ {
   "name": "Wurlitzer 1015s shipped",
   "year": "1946-47",
   "kind": "Machines",
@@ -112,12 +120,28 @@
   "source_url": "https://en.wikipedia.org/wiki/List_of_Most_Played_Juke_Box_Folk_Records_number_ones_of_1947"
  },
  {
+  "name": "Oldest juke joint still open",
+  "year": "1948",
+  "kind": "Machines",
+  "figure": "Blue Front Cafe",
+  "detail": "In Bentonia, Mississippi.",
+  "source_url": "https://www.roadsideamerica.com/tip/54318"
+ },
+ {
   "name": "Printed title strips",
   "year": "1949",
   "kind": "Money",
   "figure": "300 for 30 cents",
   "detail": "A typist managed 250 to 300 an hour.",
   "source_url": "https://blogs.lib.unc.edu/ncm/?p=37290"
+ },
+ {
+  "name": "Hole in a 45",
+  "year": "1949",
+  "kind": "Records",
+  "figure": "1.5 inches",
+  "detail": "An LP's is a quarter of an inch.",
+  "source_url": "https://clickamericana.com/media/music/45-single-spindle-inserts-collection"
  },
  {
   "name": "Jukeboxes at the peak",
@@ -136,6 +160,14 @@
   "source_url": "https://radiomuseum.org/r/seeburg_v200_x_jukebox.html"
  },
  {
+  "name": "Photographs in The Americans",
+  "year": "1958",
+  "kind": "Records",
+  "figure": "83",
+  "detail": "Several with a jukebox.",
+  "source_url": "https://www.artsy.net/artwork/robert-frank-new-york-city-candy-store-86th-street"
+ },
+ {
   "name": "The coin-machine industry",
   "year": "1959",
   "kind": "Money",
@@ -144,12 +176,28 @@
   "source_url": "https://content.time.com/time/magazine/article/0,9171,825568,00.html"
  },
  {
+  "name": "Adapters sold in a year",
+  "year": "1960s",
+  "kind": "Records",
+  "figure": "Tens of millions",
+  "detail": "The plastic kind.",
+  "source_url": "https://arcmusic.org/blog/the-45-adaptor/"
+ },
+ {
   "name": "First US jukebox royalty",
   "year": "1978",
   "kind": "Money",
   "figure": "$8 a year",
   "detail": "Per machine. Before that, nothing.",
   "source_url": "https://www.copyright.gov/history/lore/pdfs/200804%20CLore_April2008.pdf"
+ },
+ {
+  "name": "Homes that could phone in to the first video jukebox",
+  "year": "1985",
+  "kind": "Digital",
+  "figure": "20,000",
+  "detail": "In Miami.",
+  "source_url": "http://hifimagazine.net/blog/?p=9527"
  },
  {
   "name": "Compulsory license fee",
@@ -166,6 +214,30 @@
   "figure": "750",
   "detail": "",
   "source_url": "https://www.nationaldaycalendar.com/national-day/national-jukebox-day-day-before-thanksgiving"
+ },
+ {
+  "name": "Time to finish a small beer, normal volume",
+  "year": "2008",
+  "kind": "Research",
+  "figure": "14.5 minutes",
+  "detail": "At 72 decibels.",
+  "source_url": "https://www.spring.org.uk/2008/09/why-loud-music-in-bars-increases.php"
+ },
+ {
+  "name": "How much sooner, with the music up",
+  "year": "2008",
+  "kind": "Research",
+  "figure": "About 3 minutes",
+  "detail": "At 88 decibels.",
+  "source_url": "https://www.nbcnews.com/id/wbna25741296"
+ },
+ {
+  "name": "Years Mamma Mia! ran on Broadway",
+  "year": "2015",
+  "kind": "Records",
+  "figure": "Nearly 14",
+  "detail": "It opened there in 2001.",
+  "source_url": "https://en.wikipedia.org/wiki/Mamma_Mia!_(musical)"
  },
  {
   "name": "Jukebox License Office fee",
@@ -214,6 +286,14 @@
   "figure": "23 percent",
   "detail": "Second place.",
   "source_url": "https://www.acrossthecountry.com/country-music-blog/touchtunes-2026-year-end-charts"
+ },
+ {
+  "name": "Jukeboxes in one museum",
+  "year": "2026",
+  "kind": "Machines",
+  "figure": "More than 950",
+  "detail": "On the Austrian and Czech border.",
+  "source_url": "https://www.terratechnica.info/en/experience-worlds/jukebox-world"
  },
  {
   "name": "The network's cut of a digital jukebox",

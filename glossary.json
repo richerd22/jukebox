@@ -66,6 +66,12 @@
   "source_url": "https://www.rock-ola.com/blogs/news/how-we-restore-our-vintage-jukeboxes"
  },
  {
+  "term": "Hyper Pass",
+  "definition": "A TouchTunes option that puts your song ahead of the Fast Pass songs.",
+  "section": "digital",
+  "source_url": "https://www.replaymag.com/touchtunes-debuts-hyper-pass-option/"
+ },
+ {
   "term": "Juke, jook",
   "definition": "A roadside bar and dance hall run by and for Black Southerners. Where the word comes from.",
   "section": "name",
@@ -84,6 +90,18 @@
   "source_url": "https://amoa.memberclicks.net/jukebox-licensing-discount"
  },
  {
+  "term": "Jukebox musical",
+  "definition": "A show made of songs that were already famous.",
+  "section": "musical",
+  "source_url": "https://en.wikipedia.org/wiki/Jukebox_musical"
+ },
+ {
+  "term": "Jukebox queen",
+  "definition": "A title for the great Filipino ballad singers of the 1970s.",
+  "section": "queens",
+  "source_url": "https://en.wikipedia.org/wiki/Eva_Eugenio"
+ },
+ {
   "term": "Location",
   "definition": "Trade word for the bar, diner or shop where a machine sits.",
   "section": "route",
@@ -100,6 +118,12 @@
   "definition": "In music, a coin-operated piano. Often confused with a jukebox.",
   "section": "nickel",
   "source_url": "https://www.mmdigest.com/Archives/Digests/199701/1997.01.30.06.html"
+ },
+ {
+  "term": "O.C. 45",
+  "definition": "A single with an optional center you could push out.",
+  "section": "spider",
+  "source_url": "https://dj-spyder.blogspot.com/2007/11/45-rpm-adapters.html"
  },
  {
   "term": "One-stop",
@@ -162,6 +186,12 @@
   "source_url": "https://daily.jstor.org/mills-panoram-and-soundies"
  },
  {
+  "term": "Spider",
+  "definition": "The plastic insert that lets a 45 play on an ordinary turntable.",
+  "section": "spider",
+  "source_url": "https://arcmusic.org/blog/the-45-adaptor/"
+ },
+ {
   "term": "Stacking",
   "definition": "Being paid to load particular records into jukeboxes.",
   "section": "route",
@@ -178,6 +208,12 @@
   "definition": "Seeburg's magnetic core memory for selections, from 1955.",
   "section": "inside",
   "source_url": "https://radiomuseum.org/r/seeburg_tormat_control_center_tcc1.html"
+ },
+ {
+  "term": "Video jukebox",
+  "definition": "A television channel where viewers pay to choose the next video.",
+  "section": "thebox",
+  "source_url": "https://en.wikipedia.org/wiki/The_Box_(American_TV_channel)"
  },
  {
   "term": "Wallbox",

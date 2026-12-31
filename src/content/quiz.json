@@ -142,5 +142,53 @@
   "answer": 2,
   "why": "With one decoy.",
   "section": "prank"
+ },
+ {
+  "q": "What was wrong with the jukebox behind \"Don't Rock the Jukebox\"?",
+  "options": [
+   "It was stuck on one song",
+   "It had a broken leg",
+   "It ate quarters",
+   "It was unplugged"
+  ],
+  "answer": 1,
+  "why": "It was in a truck stop lounge in Virginia.",
+  "section": "songs"
+ },
+ {
+  "q": "Where did San Antonio ban rock and roll jukebox records in 1956?",
+  "options": [
+   "Schools",
+   "Bus stations",
+   "Churches",
+   "City swimming pools"
+  ],
+  "answer": 3,
+  "why": "The council was worried about the dancing, and the bathing suits.",
+  "section": "banned"
+ },
+ {
+  "q": "What did RCA design the big hole in a 45 for?",
+  "options": [
+   "A jukebox",
+   "A label",
+   "A record changer",
+   "A bigger label"
+  ],
+  "answer": 2,
+  "why": "Its own changer had a fat center post.",
+  "section": "spider"
+ },
+ {
+  "q": "What was The Box?",
+  "options": [
+   "A TV channel you phoned to pick videos",
+   "A jukebox maker",
+   "A nightclub",
+   "A record label"
+  ],
+  "answer": 0,
+  "why": "It started in Miami in 1985.",
+  "section": "thebox"
  }
 ]

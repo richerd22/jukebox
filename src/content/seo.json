@@ -45,7 +45,17 @@
   "odd": "Silent records, Happy Days and other jukebox oddities",
   "top": "The most played jukebox songs of all time, and who counted",
   "now": "Most played jukebox songs of 2026: what bars are playing now",
-  "prank": "Jukebox pranks: \"What's New Pussycat?\" and songs bars banned"
+  "prank": "Jukebox pranks: \"What's New Pussycat?\" and songs bars banned",
+  "joint": "Juke joints: what they were, and the few that are left",
+  "spider": "Why 45s have a big hole, and what the yellow adapter is",
+  "loud": "Does loud music in bars make you drink more? The studies",
+  "banned": "When jukeboxes were banned, taxed and licensed",
+  "songs": "Songs about jukeboxes: the story of \"Don't Rock the Jukebox\"",
+  "musical": "What is a jukebox musical? The first, the biggest and the name",
+  "thebox": "The Box: the TV channel you phoned to pick a video",
+  "queens": "Jukebox queens of the Philippines, and the Mexican rockola",
+  "women": "Women who ran jukebox routes: Millie McCarthy and others",
+  "find": "Where to find a real jukebox: bars, museums and how to tell"
  },
  "noticed": [
   [
@@ -131,6 +141,30 @@
   [
    "Every bar plays the same four songs",
    "/now/#which-old-songs-do-people-still-play"
+  ],
+  [
+   "The yellow plastic thing in the middle",
+   "/spider/#what-is-the-yellow-plastic-thing-in-a-45"
+  ],
+  [
+   "You phoned in and they played your video",
+   "/thebox/#what-was-the-box"
+  ],
+  [
+   "The music got louder and so did we",
+   "/loud/#does-loud-music-make-you-drink-more"
+  ],
+  [
+   "The whole show was songs I knew",
+   "/musical/#what-is-a-jukebox-musical"
+  ],
+  [
+   "I want a bar with a real one",
+   "/find/#are-there-still-bars-with-a-real-jukebox"
+  ],
+  [
+   "My lola calls her the Jukebox Queen",
+   "/queens/#what-is-a-jukebox-queen"
   ]
  ],
  "aliases": {
@@ -139,7 +173,7 @@
   "how-does-the-little-jukebox-at-the-diner-table-work": "wallbox wall box booth tabletop table remote seeburg wall-o-matic",
   "can-a-bar-block-songs-on-its-jukebox": "banned skipped filter bartender remote blocked removed",
   "who-owns-the-jukebox-in-a-bar": "operator route vendor rental lease owner",
-  "how-is-jukebox-money-split": "revenue share commission percentage 50 50 how much does a bar make earn profit owner cut how much does a bar make from a jukebox percent cut",
+  "how-is-jukebox-money-split": "revenue share commission percentage 50 50 how much does a bar make earn profit owner cut how much does a bar make from a jukebox percent cut how much does a bar make from a jukebox percentage",
   "what-makes-the-bubbles-in-a-wurlitzer": "bubble tubes bubbler lights colors 1015",
   "did-jukeboxes-pay-royalties": "ascap bmi license fee songwriter copyright",
   "what-is-an-old-jukebox-worth": "value price sell antique vintage appraisal",
@@ -151,10 +185,21 @@
   "where-does-the-word-jukebox-come-from": "called name origin why juke meaning etymology why is it called jukebox",
   "why-was-the-mob-interested-in-jukeboxes": "mafia gangster gangsters organized crime outfit",
   "what-is-the-most-famous-jukebox": "wurlitzer 1015 bubbler model iconic classic",
-  "who-invented-the-jukebox": "first earliest inventor 1889 oldest first jukebox",
+  "who-invented-the-jukebox": "first earliest inventor 1889 oldest first jukebox first jukebox inventor louis glass",
   "why-are-45s-tied-to-jukeboxes": "45 rpm seven inch single",
   "what-is-the-most-played-jukebox-song-of-all-time": " top 40 crazy patsy cline hound dog list",
   "what-is-the-most-played-song-on-jukeboxes-now": "touchtunes 2026 top songs chart ella langley",
-  "what-is-the-what-s-new-pussycat-jukebox-joke": "mulaney tom jones diner prank same song over and over"
+  "what-is-the-what-s-new-pussycat-jukebox-joke": "mulaney tom jones diner prank same song over and over",
+  "what-is-a-jukebox-musical": "mamma mia jersey boys broadway show",
+  "why-do-45s-have-a-big-hole-in-the-middle": "45 rpm record hole adapter",
+  "what-is-the-yellow-plastic-thing-in-a-45": "spider insert adapter",
+  "what-was-the-box": "video jukebox network music television you control",
+  "does-loud-music-make-you-drink-more": "volume beer study bar",
+  "are-there-any-juke-joints-left": "mississippi blues clarksdale bentonia",
+  "what-is-a-jukebox-queen": "philippines imelda papin opm",
+  "are-there-still-jukeboxes-in-mexico": "rockola cantina",
+  "is-there-a-jukebox-museum": "museum collection terra technica",
+  "were-there-women-jukebox-operators": "woman female",
+  "which-old-songs-do-people-still-play": "simple man tennessee whiskey september lose control"
  }
 }

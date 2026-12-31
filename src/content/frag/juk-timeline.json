@@ -42,6 +42,13 @@
   "source_url": "https://www.etymonline.com/word/jukebox"
  },
  {
+  "date": "1938",
+  "label": "A rockola in Mexico",
+  "detail": "The first machine is said to arrive.",
+  "era": "Golden",
+  "source_url": "https://www.asomarte.com/blog/entrada/286/el-arte-de-la-rockola/"
+ },
+ {
   "date": "1939",
   "label": "The telephone jukebox",
   "detail": "The Shyvers Multiphone starts in Seattle.",
@@ -84,6 +91,20 @@
   "source_url": "https://americanheritage.com/wurlitzer-1015"
  },
  {
+  "date": "1946-03",
+  "label": "A tax on it",
+  "detail": "New Kensington, Pennsylvania starts charging $25 a year for each jukebox.",
+  "era": "Golden",
+  "source_url": "https://www.courtlistener.com/opinion/6509727/adams-v-city-of-new-kensington/"
+ },
+ {
+  "date": "1948",
+  "label": "The Blue Front",
+  "detail": "A juke joint opens in Bentonia, Mississippi. It hasn't closed.",
+  "era": "Golden",
+  "source_url": "https://www.roadsideamerica.com/tip/54318"
+ },
+ {
   "date": "1949",
   "label": "100 selections",
   "detail": "The Seeburg M100A.",
@@ -112,11 +133,25 @@
   "source_url": "https://radiomuseum.org/r/seeburg_v200_x_jukebox.html"
  },
  {
+  "date": "1956",
+  "label": "Not at the pool",
+  "detail": "San Antonio takes rock and roll off the swimming pool jukeboxes.",
+  "era": "Golden",
+  "source_url": "https://20thcenturyhistorysongbook.com/song-book/the-fifties/criticism-of-the-devils-music-rock-roll/"
+ },
+ {
   "date": "1957-06",
   "label": "The charts stop",
   "detail": "Billboard's last jukebox chart.",
   "era": "Fade",
   "source_url": "https://davesmusicdatabase.blogspot.com/2021/09/billboard-jukebox-hits-1940-1957.html"
+ },
+ {
+  "date": "1958",
+  "label": "The Americans",
+  "detail": "Robert Frank's photographs are full of jukeboxes.",
+  "era": "Golden",
+  "source_url": "https://www.artsy.net/artwork/robert-frank-new-york-city-candy-store-86th-street"
  },
  {
   "date": "1958-12",
@@ -147,6 +182,20 @@
   "source_url": "https://collections.libraries.indiana.edu/IULMIA/exhibits/show/soundies--visualized-music-on-/legacy-of-the-soundies"
  },
  {
+  "date": "1963",
+  "label": "On the board",
+  "detail": "Millie McCarthy becomes the first woman director of the operators' association.",
+  "era": "Golden",
+  "source_url": "https://go.gale.com/ps/i.do?asid=753fc90e&id=GALE%7CA528615323&it=r&p=AONE&sid=AONE&u=googlescholar&v=2.1"
+ },
+ {
+  "date": "1969",
+  "label": "The Jukebox King",
+  "detail": "Eddie Peregrina takes the title in Manila.",
+  "era": "Fade",
+  "source_url": "https://en.wikipedia.org/wiki/Eddie_Peregrina"
+ },
+ {
   "date": "1974-04-30",
   "label": "Wurlitzer stops",
   "detail": "The last American Wurlitzer jukebox.",
@@ -168,6 +217,13 @@
   "source_url": "https://content.time.com/time/magazine/article/0,9171,963070,00.html"
  },
  {
+  "date": "1985-12-19",
+  "label": "The Box",
+  "detail": "Miami viewers start phoning in for videos.",
+  "era": "Fade",
+  "source_url": "http://hifimagazine.net/blog/?p=9527"
+ },
+ {
   "date": "1986",
   "label": "Compact discs",
   "detail": "The first CD jukebox.",
@@ -180,6 +236,13 @@
   "detail": "The Jukebox License Office replaces the compulsory license.",
   "era": "Fade",
   "source_url": "https://www.copyright.gov/history/lore/pdfs/200804%20CLore_April2008.pdf"
+ },
+ {
+  "date": "1991",
+  "label": "A broken leg",
+  "detail": "Alan Jackson has a number one about a wobbly jukebox.",
+  "era": "Fade",
+  "source_url": "https://americansongwriter.com/on-this-day-in-1990-alan-jackson-released-a-no-1-hit-inspired-by-a-broken-jukebox/"
  },
  {
   "date": "1992",
@@ -196,6 +259,20 @@
   "source_url": "https://www.sec.gov/Archives/edgar/data/0000894568/000100452299000013/0001004522-99-000013.txt"
  },
  {
+  "date": "1999",
+  "label": "Mamma Mia!",
+  "detail": "The jukebox musical becomes an industry.",
+  "era": "Screen",
+  "source_url": "https://en.wikipedia.org/wiki/Mamma_Mia!_(musical)"
+ },
+ {
+  "date": "2008-07",
+  "label": "Louder",
+  "detail": "A study times drinkers with the music up.",
+  "era": "Screen",
+  "source_url": "https://sciencedaily.com/releases/2008/07/080718180723.htm"
+ },
+ {
   "date": "2013",
   "label": "The last Wurlitzer",
   "detail": "Deutsche Wurlitzer ends jukebox production.",
@@ -210,11 +287,25 @@
   "source_url": "https://soundleisure.com/product/rocket-vinyl-jukebox/"
  },
  {
+  "date": "2016",
+  "label": "Po' Monkey's closes",
+  "detail": "A famous juke joint ends with its owner.",
+  "era": "Screen",
+  "source_url": "https://en.wikipedia.org/wiki/Po%27_Monkey%27s"
+ },
+ {
   "date": "2016-11-23",
   "label": "National Jukebox Day",
   "detail": "The first one, the day before Thanksgiving.",
   "era": "Screen",
   "source_url": "https://www.replaymag.com/touchtunes-celebrates-another-national-juke-day/"
+ },
+ {
+  "date": "2022-05-25",
+  "label": "No merger",
+  "detail": "TouchTunes and AMI call it off.",
+  "era": "Screen",
+  "source_url": "https://www.vendingtimes.com/news/touchtunes-ami-end-merger-talks/"
  },
  {
   "date": "2025",

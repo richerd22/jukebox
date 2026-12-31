@@ -68,5 +68,30 @@
   "q": "What is the most played song on jukeboxes in 2026?",
   "a": "\"Choosin' Texas\" by Ella Langley, with nearly three million plays on TouchTunes machines.",
   "section": "now"
+ },
+ {
+  "q": "What is a jukebox musical?",
+  "a": "A show whose songs were already hits before it was written, such as Mamma Mia! or Jersey Boys.",
+  "section": "musical"
+ },
+ {
+  "q": "Why do 45s have a big hole?",
+  "a": "RCA built them in 1949 for a record changer with a fat center post. The plastic adapter lets them fit an ordinary turntable.",
+  "section": "spider"
+ },
+ {
+  "q": "Are there any juke joints left?",
+  "a": "A few, mostly in Mississippi. The Blue Front Cafe in Bentonia has been open since 1948.",
+  "section": "joint"
+ },
+ {
+  "q": "Does loud music make people drink more?",
+  "a": "A 2008 experiment found that they finished a beer about three minutes sooner. A bigger study later found that volume alone didn't explain it.",
+  "section": "loud"
+ },
+ {
+  "q": "What is the biggest jukebox museum?",
+  "a": "Terra Technica, on the border of Austria and the Czech Republic, says it has more than 950.",
+  "section": "find"
  }
 ]

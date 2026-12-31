@@ -49,3 +49,13 @@ Regulars are divided. A jukebox with 100 records sounded like the bar it was in,
 Two companies. Rock-Ola builds them in Torrance, California, where it moved from Chicago in 1992, and has been British-owned since 2019.[^juk-replay19][^juk-aam] Sound Leisure of Leeds, England, brought out a new 45 rpm machine in 2016, the first in more than 20 years. It holds 70 records.[^juk-slrocket][^juk-sv18]
 
 Rock-Ola still sells to bars, but everything it builds now is a nostalgic design.[^juk-aam]
+
+### How does Hyper Pass work?
+
+You only see it when there's already a line. If other people have paid for Fast Pass, the app offers a third button, and your song goes in front of theirs.[^juk-hyper] It had been creeping out bar by bar since August 2026.[^juk-hyper]
+
+So there are now three prices for being heard: wait, push in, and push in front of the people pushing in.
+
+### Did the two big companies try to merge?
+
+In May 2022, for about three weeks. TouchTunes and AMI said that they were exploring it. The government asked for a detailed review that could have taken 18 months, and they called it off.[^juk-merger] They're still rivals. If you've ever wondered why a town has two kinds of screen and you need two apps, that's why.

@@ -1,5 +1,14 @@
 [
  {
+  "name": "Bubbler, vinyl",
+  "year": "",
+  "kind": "45 rpm",
+  "maker": "Rock-Ola",
+  "plays": "200 selections",
+  "detail": "Built in Torrance, California. One hundred singles.",
+  "source_url": "https://vimeo.com/395682969"
+ },
+ {
   "name": "Nickel-in-the-slot phonograph",
   "year": "1889",
   "kind": "Cylinder",
@@ -198,6 +207,15 @@
   "source_url": "https://www.radiomuseum.org/forum/jukebox_history_of_jukeboxes_worldwide.html"
  },
  {
+  "name": "Video Jukebox Network",
+  "year": "1985",
+  "kind": "Phone line",
+  "maker": "Steve Peters, Miami",
+  "plays": "A crawl of videos",
+  "detail": "A cable channel you phoned to pick the next video.",
+  "source_url": "https://en.wikipedia.org/wiki/The_Box_(American_TV_channel)"
+ },
+ {
   "name": "One More Time",
   "year": "1986",
   "kind": "45 rpm, later CD",
@@ -241,14 +259,5 @@
   "plays": "140 selections",
   "detail": "The first new record-playing jukebox in more than 20 years. Made in Leeds.",
   "source_url": "https://soundleisure.com/product/rocket-vinyl-jukebox/"
- },
- {
-  "name": "Bubbler, vinyl",
-  "year": "",
-  "kind": "45 rpm",
-  "maker": "Rock-Ola",
-  "plays": "200 selections",
-  "detail": "Built in Torrance, California. One hundred singles.",
-  "source_url": "https://vimeo.com/395682969"
  }
 ]
